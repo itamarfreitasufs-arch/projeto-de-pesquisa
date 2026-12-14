@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar esta skill, cite-a como abaixo."
+title: "Elaborar e avaliar o projeto de pesquisa: skill para conduzir a elaboração e a avaliação de projetos de pesquisa na seleção de mestrado e doutorado"
+type: software
+authors:
+  - family-names: "Freitas"
+    given-names: "Itamar"
+    affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
+version: "0.3"
+date-released: 2026-12-14
+license: CC-BY-4.0
+repository-code: "https://github.com/itamarfreitasufs-arch/projeto-de-pesquisa"
+url: "https://iaeduca.online/projeto/"
+keywords:
+  - projeto de pesquisa
+  - seleção de mestrado
+  - seleção de doutorado
+  - pesquisa histórica
+  - pós-graduação
+  - modelos de linguagem
+  - skill
