@@ -1,0 +1,1625 @@
+ITAMAR FREITAS
+Oficina sobre a produção de projetos de pesquisa com inteligência artificial
+Irecê, maio de 2023
+
+NOTA DE EXTRAÇÃO — 14 de dezembro de 2026
+
+Este arquivo reúne o plano e os três textos da oficina em ordem didática. A fonte é a coletânea pessoal “IA no Resenha Crítica.docx”, disponível em
+https://chatgpt.com/library?file_id=libfile_fde3_f-956054bea6648191b570920c57a469c3_ece07b5d5ed481918f0af63a7941a9db&account_id=personal
+
+Os textos são de apoio à recuperação documental do GPT “Projetos de Pesquisa”. Não há comprovação de que essa coletânea tenha sido anexada ao GPT. O texto extraído mantém as datas divergentes dos cabeçalhos e das indicações de citação, a grafia, as respostas de IA e as quebras de linha da leitura disponível. Imagens e diagramação não foram reproduzidas. Nas tabelas, consulte o documento de origem para conferir o alinhamento entre colunas. Os marcadores de página referem-se à leitura da coletânea em 567 páginas.
+
+SUMÁRIO
+0. Plano da oficina
+1. Da questão aos objetivos específicos
+2. Das fontes ao quadro teórico
+3. Da revisão da literatura à redação final
+
+
+0. PLANO   [linhas 6672–6735]
+
+Produzindo projetos de pesquisa com Inteligência Artificial
+7 de maio de 2023 | 0
+[p. 143]
+Clichê – Elaborando um projeto de pesquisa histórica | Imagem: IF/IA/Midjourney
+
+
+Colegas, boa tarde!
+Bem-vindos à oficina “Produzindo Projetos de Pesquisa em História com o auxílio da Inteligência
+artificial.
+Aqui, vocês podem acessar o texto das minhas falas, as orientações para o cumprimento das tarefas e
+alguns resultados da produção de vocês. Por hora, segue apenas o planejamento da oficina.
+Até bem breve com novas notícias.
+
+
+A natureza da oficina
+Como o próprio nome indica, trata-se de uma oficina, ou seja de um evento prático, onde cada aluno
+produzirá os elementos básicos de um anteprojeto de pesquisa individual. Para cumprir este objetivo
+principal, cada aluno deve ler o texto indicado abaixo e cumprir a avaliação diagnóstica (prova de itens
+com respostas selecionadas), antes da primeira seção, e cumprir a avaliação finalística (elaboração de um
+anteprojeto de pesquisa), em até sete dias após a última seção da oficina.
+Nas seções presenciais, não será permitida a presença de alunos que negligenciaram as duas avaliações
+preliminares. Do mesmo modo, não serão certificados os alunos que não se submeterem à avaliação
+finalística no prazo prescrito acima.
+Reitero que se trata de um evento prático. Não há aulas expositivas e todos devem exercitar a produção ou
+melhoria do seu projeto de pesquisa.
+Por fim, é necessário que cada aluno providencie uma conta no Chat GPT, acessando este link.
+
+
+Plano de Oficina
+Título: Construindo Projetos de Pesquisa com Inteligência Artificial
+Objetivo: Capacitar alunos de graduação e de pós-graduação a construírem projetos de pesquisa com
+auxílios de Inteligência Artificial.
+[p. 144]
+Duração: 15 horas (sendo seis horas presenciais e nove horas a distância)
+Ministrante: Prof. Itamar Freitas (UFS/CESAD, PPGEAFIN/Uneb)
+Público-alvo: Candidatos à seleção no PPGEAFIN da Universidade do Estado da Bahia – Uneb
+Vagas: 20
+Período: 17, 18 e 19 de maio de 2023
+Horário: das 15h às 17h
+Promoção: PPPGEAFIN/Uneb
+Local: Laboratório de Informática da Uneb, Campus XVI (Irecê)
+Calendário e conteúdo:
+Seção 1. Quarta-feira, 17/05, das 15h às 17h.
+Elaborar questão, hipótese, objetivo geral, objetivos específicos e cronograma com recursos analógicos e
+recursos de IA. Acesse aqui.
+Seção 2. Quinta-feira, 18/05, das 15h às 17h.
+Listar e descrever fontes, métodos de leitura das fontes, categorias-chave para a interpretação dos
+resultados (da leitura das fontes) com recursos analógicos e recursos de IA. Acesse aqui.
+Seção 3. Sexta-feira, 19/05, das 15h às 17h.
+Planejar e executar breve revisão da literatura com recursos analógicos e recursos de IA. Acesse aqui.
+Elaborar redação final do projeto (submeter os itens ao modelo do programa de Pós-graduação) com
+recursos analógicos e recursos de IA.
+Método: os alunos serão estimulados a conhecer e a produzir todos os elementos básicos de um projeto
+de pesquisa destinado à submissão de cursos de pós-graduação.
+Recursos:
+Laboratório de Informática da Uneb/Irecê;
+Ambiente virtual de aprendizagem (AVA).
+Bibliografia básica
+FREITAS, Itamar. A transferência de habilidades do saber-fazer histórico. Resenha Crítica.
+Aracaju/Crato, 13 abr. 2023.
+LAVILLE, Christian; DIONNE, Jean. Do problema à hipótese. In: A construção do saber: manual de
+metodologia da pesquisa em ciências humanas. Porto Alegre: Artmed; Belo Horizonte: Editora da UFMG,
+1999. p.85-161.
+Tags: Inteligência artificial, Projeto de Pesquisa
+
+
+1. PRIMEIRA SESSÃO   [linhas 5807–6176]
+
+Produzindo projetos de pesquisa histórica com Inteligência Artificial: da questão aos objetivos específicos
+17 de maio de 2023 | 0
+
+
+
+
+A mística do mestrado 1 | Imagem: IF/IA/Midjourney (2023)
+Introdução
+Colegas, bem-vindos à primeira sessão da oficina “Produzindo projetos de pesquisa histórica com
+Inteligência Artificial.” Hoje, vamos explorar os três primeiros elementos básicos da estrutura de um
+projeto de pesquisa: questão, hipótese e objetivos.
+Espero que, ao final desta seção, você esteja capacitado a criar e ordenar logicamente uma questão, uma
+hipótese e objetivos geral e específicos para o seu anteprojeto de pesquisa.
+Para que a meta seja atingida, é necessário muita predisposição da sua parte, no sentido de inventar e
+experimentar a partir dos seus interesses e carências, sem olhar para os lados (livre do preconceito).
+Este encontro tem a duração de 120 minutos e exige o livre acesso ao Novo Bing e/ou ao Chat GPT.
+Exige também que você leia as descrições das duas linhas de pesquisa do PPGEAFIN, que podem ser
+acessadas neste link.
+
+
+Questão
+Toda pesquisa histórico-acadêmica começa com um problema de pesquisa. Este problema se expressa,
+inicialmente, na forma de uma questão orientadora. Inspirada no legado metodológico de Francis
+Bacon, que defendia a formulação de boas perguntas como chave para a produção de conhecimento novo,
+essa questão deve ser expressa em forma de frase interrogativa, dentro das normas da língua portuguesa.
+Exemplo de formulação da questão:
+Quais são as raízes do autoritarismo brasileiro?
+Quais as consequências da permanência do caráter autoritário da sociedade brasileira para a maioria
+da população?
+[p. 123]
+Hipótese
+A hipótese é uma resposta provisória à questão formulada. Ela pode ou não estar explicitada no texto,
+mas geralmente se manifesta como uma suposição que relaciona causas e consequências entre variáveis.
+Hipóteses extraídas da obra de Schwarcz:
+               A consolidação centenária de mitos nacionais — como a crença na convivência
+         harmônica entre raças, na ausência de hierarquia e numa suposta democracia plena — sustenta a
+         permanência do autoritarismo no Brasil.
+                A sobrevivência desses mitos naturaliza a desigualdade e perpetua problemas estruturais
+         como racismo, patrimonialismo, corrupção, violência e intolerância.
+Objetivo Geral
+O objetivo geral é a ação intelectual necessária para responder à questão, formulada por meio de um
+verbo no infinitivo. Ele indica a finalidade principal do estudo.
+Objetivo geral da obra de Schwarcz (implícito):
+Reconhecer algumas das raízes do autoritarismo no Brasil, que afloram no presente, mas estão
+profundamente enraizadas na história nacional.
+Objetivos Específicos
+Os objetivos específicos derivam do objetivo geral e operacionalizam sua realização em ações mais
+concretas e delimitadas. São desdobramentos que facilitam o alcance da meta principal da pesquisa.
+Objetivos específicos possíveis (a partir da obra de Schwarcz):
+               Demonstrar a relação entre o racismo secular da sociedade brasileira e os mitos da
+         democracia racial.
+                 Analisar como o “mandonismo” e o patrimonialismo contribuíram historicamente para o
+         autoritarismo institucionalizado.
+                 Investigar os impactos contemporâneos da permanência desses mitos autoritários na
+         vida cotidiana da população marginalizada.
+                Examinar como a narrativa da “democracia racial” silencia conflitos e legitima
+         desigualdades estruturais.
+
+
+Se quiser, posso ajudá-lo a aplicar esse modelo ao seu próprio tema de pesquisa. É só me dizer qual é a
+sua questão ou área de interesse!
+Quadro 1.
+Questão: Quais as raízes do autoritarismo brasileiro?
+Hipótese: O autoritarismo brasileiro provém da criação e consolidação de mitos sintetizados na
+expressão “democracia racial”.
+Objetivo geral: Demonstrar que a naturalização da desigualdade por meio da invenção e consolidação de
+mitos como a “democracia racial” são características de “governos autoritários”.
+Objetivos específicos:
+Demonstrar a relação entre o racismo secular da sociedade brasileira e as tentativas de renovação do mito
+da democracia racial.
+Demonstrar a relação entre o “mandonismo” secular da sociedade brasileira e as tentativas de renovação
+do mito da democracia racial.
+Demonstrar a relação (…)
+Se você chegou até aqui, já deve estar se questionando: “Onde entra a Inteligência Artificial?” Eu
+respondo sem rodeios. Toda ferramenta baseada em IA, obviamente, configura-se como um instrumento,
+ou seja, uma extensão do pensamento humano. Ela é um auxiliar ao trabalho do futuro historiador na
+elaboração do projeto de pesquisa.
+[p. 124]
+Esse auxílio pode se dar em diferentes níveis de complexidade. Quanto mais você domina os conceitos,
+habilidades e valores aprendidos analogicamente no curso de graduação, mais autonomia gozará diante
+das ferramentas de IA.
+A primeira possibilidade de uso é a que eu menos admito: inspirar a construção de problemas de pesquisa
+a partir de temas de pesquisa. Admito com desprazer porque entendo que a questão de pesquisa deve
+refletir uma carência na vida prática, orientada por valores ou princípios ideológicos experimentados pelo
+projetista. A realidade dos graduados, porém, supera esse meu princípio e desejo, como exemplificado no
+exemplo caricato que se segue
+
+
+Eu sou Bento
+Bento é filho de remanescente quilombola. Conhece muito sobre a memória da sua comunidade e já leu
+dois livros sobre quilombolas no Brasil. Ele quer entrar para o mestrado em História do PPGEAFIN da
+Uneb. Contudo, não há sinal de internet onde ele mora e o humano especialista em quilombolas está a
+100km de distância. Bento pode, assim, conversar com a máquina e pedir uma lista de questões para
+deflagrar o seu projeto. Esse diálogo é reproduzido no quadro 2:
+Quadro 2.
+Bento: Liste dez questões sobre a experiência de quilombolas na região da grande Jacobina que me
+possibilitem iniciar a elaboração de um projeto de Mestrado.
+Chat GPT:
+1.   Como se deu a formação e desenvolvimento dos quilombos na região da Grande Jacobina ao longo
+do tempo, considerando os contextos históricos, políticos e sociais?
+2.   Quais são as principais tradições culturais e práticas preservadas pelos quilombolas na região da
+Grande Jacobina, e como elas evoluíram ao longo das gerações?
+3.    Como as comunidades quilombolas da Grande Jacobina se relacionam com o meio ambiente e os
+recursos naturais, e quais são as práticas sustentáveis que podem ser identificadas nesses grupos?
+4.   Quais são as principais lutas e desafios enfrentados pelas comunidades quilombolas na região da
+Grande Jacobina em relação à garantia de direitos, acesso à terra e reconhecimento?
+5.    Como se dá a organização política e social das comunidades quilombolas na Grande Jacobina e
+quais são as estratégias de resistência adotadas por esses grupos?
+6.    De que forma a educação formal e não formal é desenvolvida nas comunidades quilombolas da
+Grande Jacobina, e quais são os principais desafios enfrentados na promoção da educação de qualidade e
+culturalmente relevante?
+7.   Como a identidade quilombola é vivenciada e transmitida nas comunidades da Grande Jacobina,
+considerando as dinâmicas de gênero, geração e intercâmbio cultural?
+8.   Como a saúde e o bem-estar são compreendidos e promovidos nas comunidades quilombolas da
+Grande Jacobina, levando em conta as práticas tradicionais e a relação com o sistema de saúde formal?
+9.    De que forma as comunidades quilombolas da Grande Jacobina interagem com outras comunidades
+tradicionais, povos indígenas e o restante da sociedade, considerando as relações de cooperação e
+conflito?
+10. Quais são as principais narrativas e histórias de vida dos quilombolas na Grande Jacobina, e como
+essas experiências individuais e coletivas contribuem para a compreensão do passado e do presente
+dessas comunidades?
+Aviso importante: não tente lutar contra a máquina. Lembre: bots são “máquinas”. Não inicie o seu pela
+busca dos defeitos da máquina. Tente localizar ideias executáveis, em primeiro lugar.
+Se agir dessa forma proativa, perceberá que a máquina fornece respostas com alto grau de plausibilidade
+entre as habilidades e conhecimentos – historiar formação comunitária (1), identificar percepções de
+identidade (7) ou identificar interações sociais com povos indígenas (9).
+[p. 125]
+Vai perceber ainda que a máquina fornece respostas com alto grau de plausibilidade entre habilidades,
+conhecimentos e valores. Observe que a maioria das questões (quadro 2) possui orientação progressista
+em relação ao princípio de igualdade.
+Isso ocorre porque a sua base de dados das máquinas, até onde sabemos, reúne uma vulgata formada de
+segmentos de textos previsíveis, constituída ao longo de décadas por pesquisadores especialistas que
+publicaram suas ideias sobre aquele tema.
+Vejamos, agora, outro auxílio importante para o companheiro Bento, que está longe da internet e dos
+especialistas: a geração de objetivos e hipóteses a partir de uma questão fornecida pela própria máquina.
+Tire proveito da vulgata replicada pela máquina e as virtudes apresentadas acima se repetirão. Observe o
+quadro 3.
+Quadro 3.
+Bento: Gere cinco hipóteses coerentes com este problema de pesquisa: “De que forma a educação formal
+e não formal é desenvolvida nas comunidades quilombolas da Grande Jacobina, e quais são os principais
+desafios enfrentados na promoção da educação de qualidade e culturalmente relevante?”
+Chat GPT:
+1.    Hipótese: A educação formal nas comunidades quilombolas da Grande Jacobina pode ser
+insuficiente em termos de infraestrutura e recursos, dificultando o acesso dos estudantes quilombolas à
+educação de qualidade e adequada às suas realidades culturais.
+2.   Hipótese: A educação não formal nas comunidades quilombolas da Grande Jacobina, como a
+transmissão de conhecimentos e práticas culturais, pode ser fundamental na preservação da identidade
+quilombola e na construção de um senso de pertencimento, complementando a educação formal.
+3.    Hipótese: A formação e capacitação de professores quilombolas na Grande Jacobina pode ser um
+fator crucial para garantir uma educação culturalmente relevante, mas enfrenta obstáculos como a falta de
+oportunidades de formação específica e o reconhecimento de sua importância.
+4.    Hipótese: A implementação de políticas públicas e ações afirmativas voltadas para a educação nas
+comunidades quilombolas da Grande Jacobina pode enfrentar barreiras devido à falta de articulação entre
+os órgãos governamentais, a comunidade e as lideranças quilombolas.
+5.    Hipótese: O uso de tecnologias de informação e comunicação nas comunidades quilombolas da
+Grande Jacobina pode ter um impacto significativo no acesso à educação formal e não formal, porém, a
+falta de infraestrutura e acesso à internet de qualidade pode limitar essas oportunidades.
+Suponhamos, por fim que o nosso Bento tenha simpatizado com a primeira hipótese. Ele pode pedir que o
+Chat GPT elabore objetivos geral e específico com base nas escolhas efetuada até agora. Combinando a
+questão e a hipótese escolhida (acima) e as respostas sobre objetivos, ele terá finalizado a estrutura
+mínima do projeto, como descrito no quadro 4.
+Quadro 4.
+Problema:
+De que forma a educação formal e não formal é desenvolvida nas comunidades quilombolas da Grande
+Jacobina, e quais são os principais desafios enfrentados na promoção da educação de qualidade e
+culturalmente relevante?
+Hipótese:
+A educação formal nas comunidades quilombolas da Grande Jacobina pode ser insuficiente em termos de
+infraestrutura e recursos, dificultando o acesso dos estudantes quilombolas à educação de qualidade e
+adequada às suas realidades culturais.
+Objetivo Geral:
+Analisar a educação formal e não formal nas comunidades quilombolas da Grande Jacobina,
+identificando os principais desafios e fatores que dificultam o acesso à educação de qualidade e
+culturalmente relevante para os estudantes quilombolas.
+Objetivos Específicos:
+1.   Investigar as condições de infraestrutura e recursos das escolas nas comunidades quilombolas da
+[p. 126]
+Grande Jacobina, a fim de identificar possíveis limitações que afetam a qualidade da educação formal.
+2.   Examinar as práticas pedagógicas utilizadas na educação formal nessas comunidades, avaliando se
+são adequadas às realidades culturais dos estudantes quilombolas e se contemplam aspectos importantes
+de sua identidade.
+3.   Estudar a relação entre a educação formal e a educação não formal nas comunidades quilombolas
+da Grande Jacobina, analisando como a transmissão de conhecimentos e práticas culturais ocorre e se
+complementa à educação formal.
+4. Avaliar as políticas públicas e programas existentes voltados para a educação nas comunidades
+quilombolas da Grande Jacobina, identificando possíveis lacunas e áreas de melhoria para garantir o
+acesso dos estudantes quilombolas à educação de qualidade e culturalmente relevante.
+Nós já sabemos que Bento é um noviço na pesquisa sobre quilombolas. Mas isso não o impede de avaliar
+as respostas da máquina. Com calma e atenção, ele pode estimar o grau de plausibilidade da relação entre
+as habilidades e os conhecimentos de cada objetivo específico – Investigar “infraestrutura e recursos” da
+escola (1), conhecer a “relação entre educação formal e educação não formal” (3).
+Bento pode avaliar o grau de plausibilidade entre as habilidades entre os objetos do conhecimento de
+todos os objetivos específicos – “infraestrutura e recursos” (1), “políticas públicas e programas” (4),
+“limitações que afetam a qualidade” (1) e “lacunas e áreas de melhoria” (4).
+Bento pode, por fim, observar o movimento do mais abstrato ao menos abstrato em termos de objeto do
+conhecimento – a relação entre “educação formal e educação não formal (objetivo geral) e as formas de
+“transmissão de conhecimentos e práticas” (3) e a qualidade das “políticas públicas e programas (4) – e
+em termos de habilidades – “analisar” (objetivo geral) e “identificar” (1) e “avaliar” (4). Efetivamente, os
+objetivos específicos traduzem o objetivo geral, ou seja, tornam o objetivo geral realizável, porque o
+detalham.
+Lembrem que Bento não conhecia a lógica que envolvia o esquema inicial do projeto: a questão que
+determina o objetivo e a hipótese e o objetivo que é traduzido em objetivos detalhados (os objetivos
+específicos).
+Bento, contudo, não é tábula rasa. Ele aprendeu a raciocinar com ordem e segundo princípios de
+causa/consequência, coerência e coesão. Avaliando minimamente as respostas da máquina, ele aprendeu a
+relacionar os elementos básicos da primeira parte de um projeto de pesquisa. Se fizer isso várias, vezes,
+Bento poderá aprender com a máquina e ampliar a sua autonomia em relação à máquina e ao especialista.
+
+
+Eu não sou Bento
+Vimos o uso da máquina por um leigo. Mas suponhamos que você esteja a pensar: “Este sujeito não me
+representa. Onde entra o auxílio GPT para os não Bento?”
+Desconheço os limites de uso das ferramentas para os iniciados, mas vou citar alguns usos de ocasião. Se
+você possui algum tipo de orientação humana especializada, já leu bastante sobre o objeto de interesse,
+ensaiou algum tipo de investigação, na forma de monografia ou comunicação científica, você pode
+incorporar alguns padrões de qualidade, como aqueles apresentados acima, sem a muleta do Chat GPT.
+Assim, você age com autonomia quando transforma uma carência da vida prática em questão; quando
+formula esta questão dentro das normas da língua portuguesa; quando deriva desta questão uma hipótese;
+quando deriva desta hipótese um objetivo (e vice-versa), quando traduz este objetivo geral mais abstrato
+em vários objetivos específicos menos abstratos (organizando as habilidades das mais simples às mais
+complexas); quando produz enunciados de objetivos específicos plausíveis entre habilidades e
+conhecimentos; entre habilidades, conhecimentos e valores; quando produz enunciados de objetivos
+específicos distintos e complementares entre si no que diz respeito às habilidades e aos objetos de
+conhecimento.
+Além dos modelos apresentados pelas respostas da máquina, você pode tirar partido de algumas
+estratégias de simulação que abreviam ruídos entre o que você pensa e o que escreve no projeto, entre o
+que você pensa e o que o orientador fala e entre o que o orientador fala e efetivamente quer, como
+exemplificado nos quadros 5, 6 e 7.
+Testando a coerência entre o seu pensamento e o que você representa por escrito.
+[p. 127]
+Quadro 5.
+Eu não sou Bento:
+Entendo a mudança histórica determinada por conflitos de classe. Este problema de pesquisa explicita
+meu posicionamento teórico/político em História? “De que forma a educação formal e não formal é
+desenvolvida nas comunidades quilombolas da Grande Jacobina, e quais são os principais desafios
+enfrentados na promoção da educação de qualidade e culturalmente relevante?”
+Chat GPT:
+A questão central proposta – “De que forma a educação formal e não formal é desenvolvida nas
+comunidades quilombolas da Grande Jacobina, e quais são os principais desafios enfrentados na
+promoção da educação de qualidade e culturalmente relevante?” – não explicita diretamente seu
+posicionamento teórico/político em História baseado na mudança histórica determinada por conflitos de
+classe. No entanto, é possível abordar essa perspectiva em sua pesquisa ao analisar os desafios e
+dinâmicas da educação nas comunidades quilombolas.
+Para incluir seu posicionamento teórico/político, você pode reformular a questão central, de modo a
+refletir a perspectiva dos conflitos de classe e seu impacto na educação quilombola. Por exemplo:
+“Como os conflitos de classe e as desigualdades socioeconômicas afetam o desenvolvimento da educação
+formal e não formal nas comunidades quilombolas da Grande Jacobina, e quais são os principais desafios
+enfrentados na promoção da educação de qualidade e culturalmente relevante?”
+Dessa forma, a questão central passa a incorporar a perspectiva dos conflitos de classe e permite que
+você explore as implicações dessa abordagem teórica na análise da educação quilombola.
+Testando a coerência entre o que eu represento por escrito e o que o meu orientador fala.
+Quadro 6.
+Eu não sou Bento:
+Meu provável orientador obriga a inserir a categoria “decolonialidade” em todos os projetos que orienta.
+Como posso adequar esta questão de pesquisa ao fundamento teórico que ele abona? Questão de
+pesquisa: “De que forma a educação formal e não formal é desenvolvida nas comunidades quilombolas
+da Grande Jacobina, e quais são os principais desafios enfrentados na promoção da educação de
+qualidade e culturalmente relevante?”
+Chat GPT:
+Para adequar a questão de pesquisa ao fundamento teórico da “decolonialidade” abonado pelo seu
+provável orientador, você pode reformular a questão central, incorporando o enfoque decolonial. A
+perspectiva decolonial busca questionar e desconstruir as narrativas e estruturas coloniais, valorizando
+saberes, práticas e perspectivas locais e não ocidentais. Nesse sentido, a educação decolonial visa
+promover uma abordagem educacional que respeite e incorpore a diversidade cultural e histórica das
+comunidades quilombolas.
+A questão de pesquisa reformulada pode ser:
+“De que forma a educação formal e não formal nas comunidades quilombolas da Grande Jacobina
+incorpora a perspectiva decolonial, e quais são os principais desafios enfrentados na promoção de uma
+educação de qualidade, culturalmente relevante e decolonial?”
+Essa reformulação permite explorar como a educação formal e não formal nas comunidades quilombolas
+está alinhada com a decolonialidade e analisar os desafios enfrentados para implementar uma educação
+decolonial.
+Testando a coerência entre o que o meu orientador fala e o que ele pode efetivamente querer que eu faça,
+ou seja, adequando o meu projeto às injunções políticas da academia.
+Quadro 7.
+Eu não sou Bento:
+Meu provável orientador obriga a inserir a categoria “decolonialidade” em todos os projetos que orienta,
+mas eu já li que os usuários desta categoria divergem quanto ao seu significado, desde os mais
+conciliadores com a epistemologia da ciência moderna/europeia e os mais radicais que pregam o não uso
+[p. 128]
+de qualquer epistemologia de origem europeia? Questão de pesquisa: “De que forma a educação formal e
+não formal é desenvolvida nas comunidades quilombolas da Grande Jacobina, e quais são os principais
+desafios enfrentados na promoção da educação de qualidade e culturalmente relevante?”
+Chat GPT:
+Entendo suas preocupações em relação à categoria “decolonialidade”. No entanto, é possível integrar a
+decolonialidade em sua pesquisa de maneira que seja relevante e respeite a diversidade de perspectivas
+sobre o tema. No contexto da sua questão de pesquisa, você pode abordar a decolonialidade ao analisar a
+educação formal e não formal nas comunidades quilombolas da Grande Jacobina.
+1.   Como os currículos e práticas pedagógicas nas escolas e instituições de ensino formais e não
+formais reproduzem ou resistem às epistemologias e práticas coloniais nas comunidades quilombolas da
+Grande Jacobina?
+2.   Qual é a presença e a importância dos conhecimentos e saberes locais das comunidades
+quilombolas no processo educacional, e como esses conhecimentos podem ser valorizados e integrados à
+educação formal e não formal?
+3.   Como as relações de poder dentro das instituições educacionais e entre os diferentes atores
+envolvidos (educadores, alunos, comunidades e políticas públicas) influenciam o desenvolvimento da
+educação decolonial nas comunidades quilombolas da Grande Jacobina?
+4.    De que maneira a educação nas comunidades quilombolas promove o diálogo intercultural e o
+respeito à diversidade, abordando questões de identidade, cultura e história das comunidades em questão?
+5.   Quais são os principais desafios enfrentados pelas comunidades quilombolas na promoção da
+educação de qualidade e culturalmente relevante, e quais são as possíveis soluções e estratégias para
+superar esses desafios, considerando as diferentes perspectivas sobre a decolonialidade?
+Além das simulações em termos políticos/epistêmicos, você pode submeter o seu esquema inicial de
+projeto a uma avaliação sobre a presença de falácias. Como desconheço o seu problema de pesquisa, seu
+objetivo e suas hipóteses, vou submeter o suposto esquema empregado por Lilia Schwarcz à crítica do
+Chat GPT. Veja o resultado no quadro 6.
+Quadro 8.
+Itamar:
+Quais falácias você encontra neste esquema inicial de projeto?
+Questão: Quais as raízes do autoritarismo brasileiro.
+Hipótese: O autoritarismo brasileiro provém da criação e consolidação de mitos sintetizados na expressão
+“democracia racial”.
+Objetivo geral: Demonstrar que a naturalização da desigualdade por meio da invenção e consolidação de
+mitos como a “democracia racial” são características de “governos autoritários”.
+Objetivos específicos:
+Demonstrar a relação entre o racismo secular da sociedade brasileira e as tentativas de renovação do mito
+da democracia racial.
+Demonstrar a relação entre o “mandonismo” secular da sociedade brasileira e as tentativas de renovação
+do mito da democracia racial.
+Chat GPT:
+Ao analisar o esquema inicial do projeto apresentado, é possível identificar alguns problemas e
+inconsistências que podem ser considerados falácias ou questões a serem aprimoradas:
+·     Falácia da falsa causa: A hipótese sugere que o autoritarismo brasileiro provém exclusivamente da
+criação e consolidação de mitos como a “democracia racial”. No entanto, essa relação causal pode ser
+simplista e negligenciar outras possíveis raízes e fatores que contribuem para o autoritarismo brasileiro.
+·     Falácia do espantalho: O objetivo geral busca demonstrar que a naturalização da desigualdade por
+meio de mitos como a “democracia racial” são características de “governos autoritários”. No entanto,
+essa afirmação pode distorcer a complexidade do tema ao focar apenas em governos autoritários e ao
+[p. 129]
+relacionar o mito da democracia racial somente a esse tipo de governo.
+·     Repetição nos objetivos específicos: Os objetivos específicos parecem focar na relação entre
+diferentes aspectos da sociedade brasileira (racismo secular e “mandonismo”) e as tentativas de
+renovação do mito da democracia racial. No entanto, a repetição da estrutura desses objetivos pode
+limitar a profundidade e abrangência da análise proposta.
+Para aprimorar o esquema inicial do projeto, considere:
+·     Revisar a hipótese, de modo a abordar outras possíveis causas ou fatores que contribuem para o
+autoritarismo brasileiro, evitando a simplificação da relação causal.
+·    Refinar o objetivo geral, contemplando uma abordagem mais ampla e complexa do tema, sem
+reduzi-lo apenas aos governos autoritários.
+·     Diversificar os objetivos específicos, explorando diferentes aspectos e conexões entre o
+autoritarismo, a democracia racial e outros fatores históricos, políticos e sociais relevantes.
+Observe as respostas da máquina. Onde estão os acertos? Onde estão os exageros da máquina? Lembre-se
+do princípio de funcionamento: a previsibilidade das frases capturada numa vulgata construída por
+especialistas.
+Depois de lembrar, tente avaliar o grau de eficiência da máquina, comparando comando e respostas. Com
+vários exercícios deste tipo você perceberá repetições de respostas que o levarão a concluir que, em
+termos de crítica de falácias, a máquina é bastante generalista (como são a maioria dos especialistas que
+evitam se indispor com os colegas). Em resumo, você aprenderá a fazer crítica de falácias e a não repetir a
+generalidade dos especialistas.
+
+
+Conclusões
+Nesta primeira sessão, tentei convencê-lo de que a construção do projeto de pesquisa histórica pode se
+iniciar com três elementos básicos: questão, hipóteses e objetivos. Reiterei que o funcionamento lógico
+depende prioritariamente do enunciado de uma questão.
+Tentei também convencê-lo de que a máquina pode oferecer diferentes tipos de auxílio, a depender da sua
+familiaridade com a matéria ou a sua experiência na construção de outros exemplares do gênero projeto
+de pesquisa.
+Por fim, deixei claro que podemos aprender longe dos especialistas, se estivermos, efetivamente,
+predispostos a adquirir autonomia intelectual.
+Na próxima seção, experimentaremos o uso da máquina para listar e descrever fontes, métodos de leitura
+das fontes e categorias-chave preliminares para a interpretação dos resultados.
+
+
+Para citar este texto
+FREITAS, Itamar. Produzindo projetos de pesquisa histórica com Inteligência Artificial: da questão aos
+objetivos específicos Resenha Crítica. Aracaju/Crato, 17 maio, 2023. Disponível em
+<https://www.resenhacritica.com.br/todas-as-categorias/produzindo-projetos-de-pesquisa-historica-com-
+inteligencia-artificial-da-questao-aos-objetivos-especificos/>.
+Tags: Chat GPT, Inteligência artificial, Projeto de Pesquisa
+
+
+2. SEGUNDA SESSÃO   [linhas 3–581]
+
+Produzindo projetos de pesquisa histórica com Inteligência Artificial: das fontes ao quadro teórico
+13 de abril de 2025 | 0
+
+
+
+
+A mística do mestrado 2 | Imagem: IF/IA/Midjourney (2023)
+Introdução
+Colegas, bem-vindos à segunda sessão da oficina “Produzindo projetos de pesquisa histórica com
+Inteligência Artificial.”
+Hoje, vamos explorar mais três elementos básicos da estrutura de um projeto de pesquisa: fontes,
+procedimentos e categorias interpretativas.
+Espero que, ao final desta seção, você esteja capacitado a listar e tipificar as fontes e anunciar
+logicamente os procedimentos de uso dessas fontes e as categorias orientadoras da interpretação do seu
+anteprojeto de pesquisa.
+Para que a meta seja atingida, é necessário predisposição da sua parte, no sentido de inventar e
+experimentar a partir dos seus interesses e carências, sem olhar para os lados (livre do preconceito com
+teorias divergentes).
+Este encontro tem a duração de 120 minutos e exige o livre acesso ao Novo Bing e/ou ao Chat GPT.
+
+
+As fontes e o seu processamento
+Se você já possui a questão central, hipóteses e objetivos (temas da primeira sessão desta oficina), precisa
+de elementos para convencer o avaliador de que é capaz de transformar a sua hipótese em tese. Esses
+elementos são, inicialmente, as fontes.
+Aqui, fonte significa o que lhe vêm à cabeça de imediato: “nascente, lugar de onde brota a água: esse é
+sentido etimológico comum às línguas alemã, francesa, italiana, espanhola e portuguesa para a palavra
+fonte” (Freitas, 2023).
+É provável que você me questione: “Por que tenho que listar as fontes se apenas estou fazendo um
+anteprojeto?” Eu respondo que é exatamente pelo fato de ser somente um anteprojeto que você deve
+demonstrar com maior rigor, ou seja, “provar, dar fé, enfim, fazer crer” que tem condições de levar
+adiante a sua pesquisa. As fontes “são instrumentos de convencimento e de persuasão, ou seja, são
+“coisas” que empregamos para modificar ou confirmar o pensamento de alguém e até levar esse alguém a
+agir da maneira como nós intencionamos (Freitas, 2023).
+[p. 2]
+Veja o caso de Joceneide Cunha, no livro Negras(os) da Guiné e de Angola – Nações africanas, vivências
+e sociabilidades em Sergipe (1720-1835). Seu objetivo é mapear identidades étnicas dos africanos que
+viveram na Província de Sergipe, em meados do século XIX.
+Suponhamos que “Negras(os da Guiné e de Angola” fosse um projeto de pesquisa e que ela estivesse em
+frente a um examinador. A questão posta pelo arguidor imediatamente ao anúncio do objetivo seria: “De
+onde (de qual lugar) você vai colher informações sobre as identidades dos africanos?”
+Esse “de onde”, ela traduziria imediatamente por: “quem vai me dar” e, necessariamente, “o que vai me
+dar” informações que me permitam dizer que “a identidade dos africanos era x, y ou z”?
+Este “o quê” só pode ser um escrito, um som ou uma imagem física ou uma imagem lembrada. Este “o
+quê” são as coisas manipuláveis por nossa mente para construir a realidade.
+Como os sujeitos subalternizados da pesquisa de Joceneide Cunha estão mortos, não há sons das suas
+vozes, não há imagens físicas, não há lembranças seguras de sons ou de imagens dos seus descendentes
+de quinta ou sexta geração. Também não há escritos deixados deliberadamente pelos africanos nos
+arquivos, por motivos óbvios.
+Sobraram à pesquisadora os artefatos tridimensionais (objetos de culto e edificações de templos-sede das
+irmandades) e os escritos produzidos pelo Estado sobre os africanos.
+Levando em conta a natureza da questão central e considerando os objetos de culto e edificações como
+testemunhos limitados, ela opta por outras fontes mais loquazes sobre as identidades dos africanos: os
+processos criminais, processos de inventários, livros de batismos e livros de casamento.
+Acompanhe o quadro 1. Observe a relação lógica entre o objetivo geral e os específicos; observe a relação
+lógica (ainda mais importante) entre o objetivo específico, as prováveis fontes que a auxiliam no
+cumprimento dos objetivos específicos e a provável informação que subsidia a resposta à questão
+principal.
+Quadro 1
+Problema: quais identidades étnicas os africanos de Sergipe, no século XIX, atribuíam a si e aos pares?
+Objetivo geral: mapear identidades étnicas dos africanos que viveram na Província de Sergipe, em
+meados do século XIX.
+Objetivos específicos:
+Objetivos específicos, prováveis fontes e potenciais informações:
+Descrever as condições socioeconômicas experimentadas pelos africanos em Sergipe, em meados do
+século XIX.
+Identificar quantidade e ocupação das populações africanas em Sergipe, em meados do século XIX.
+Identificar situações estratégias mediadoras da criação de identidades entre africanos.
+Identificar “nações” de africanos em Sergipe.
+Objetivos específicos               Prováveis fontes                  Potenciais informações
+Descrever as condições         Teses, dissertações, monografias, Dados totais sobre as populações
+socioeconômicas experimentadas livros e capítulos de livro sobre livre e escrava e suas respectivas
+pelos africanos em Sergipe, em história econômica de Sergipe no ocupações no mundo da
+meados do século XIX.          século XIX.                       produção.
+                                                                      Dados detalhados sobre as
+Identificar quantidade e ocupação
+                                                                      populações livre e escrava, suas
+das populações africanas em       Testamentos e inventários de
+                                                                      respectivas ocupações e
+Sergipe, em meados do século      bens.
+                                                                      potencialidades para a formação
+XIX.
+                                                                      de comunidades e identidades.
+Identificar situações estratégias                                     Dados sobre “redes de proteção e
+mediadoras da criação de            Livros de batismo.                solidariedade” por meio de
+identidades entre africanos                                           “compadrio”.
+Identificar “nações” de africanos Testamentos, inventários de bens Dados sobre os demarcadores
+[p. 3]
+                                                                      identitários (africanos, angola,
+                                                                      jege…) e os seus instrumentos de
+                                                                      criação e consolidação
+em Sergipe.                        e livros de batismo.
+                                                                      (negociação com proprietários,
+                                                                      compadrio, filiação a
+                                                                      irmandades).
+Agora, tente você mesmo fazer este exercício. Quais são enunciados menos abstratos (objetivos
+específicos) que traduzem o seu objetivo geral? Que coisas podem portar informação que lhe possibilitem
+cumprir os objetivos específicos anunciados no seu projeto? São Coisas ou pessoas?
+Se são coisas, são de qual tipo, escritos, sons, falas, imagens lembradas, escritos lembrados, imagens
+físicas fixas, imagens físicas em movimento ou artefatos tridimensionais?
+Se são pessoas, sob quais meios elas comunicam as informações de que você precisa, são escritos, sons,
+falas, imagens lembradas, escritos lembrados, imagens físicas fixas, imagens físicas em movimento ou
+artefatos tridimensionais?
+Ao executar o exercício, reflita sobre essas três incertezas que nos acompanham durante a elaboração de
+um projeto de pesquisa. Sua construção é um eterno vai e vem (um passo à frente no desconhecido e dois
+para trás no já dominado).
+Em primeiro lugar, esteja sempre pronto a reformular uma coisa ou outra coisa (o objetivo específico, a
+natureza, a quantidade e o uso da fonte). As fontes nem sempre fornecem diretamente o que precisamos.
+Não raro, é necessário manufaturá-las, por exemplo, transformando imagens em proposições claras em
+diferentes camadas de interpretação, transformando sons em palavras escritas, transformando palavras
+escritas em números e/ou transformando números em gráficos. A lição é do nosso Michel de Certeau
+(1982, p.74-79).
+Em segundo lugar, você nunca sabe com certeza se a fonte existe na quantidade adequada à resolução do
+problema central. Além disso, você nunca sabe a priori se a fonte possui a qualidade adequada, ou seja, se
+vai fornecer exatamente o que você precisa para cumprir o objetivo específico. Não só porque a economia
+das fontes é desigual para domínios historiográficos e problemas de pesquisa, mas, principalmente,
+porque os problemas/objetivos específicos de pesquisa vão se reproduzido como coelhos, à medida que
+você vai dominando os processos de leitura e experimentando possibilidades de interpretação. A lição é
+de Charles Langlois e de Charles-Victor Seignobos (1992).
+Por fim, você nunca sabe a priori se possui capacidade de ler a fonte adequadamente para extrair dela o
+que necessita. Às vezes você entra na pesquisa com cabedal compatível; às vezes tem que investir em
+curso rápidos; às vezes tem que contar com a solidariedade dos colegas de turma ou dos companheiros do
+grupo de pesquisa; às vezes tem que pagar pelo serviço de especialistas.
+O que tem a ver a IA com tudo isso? Novamente, nem o céu é o limite. Lembram de Bento? Ele tem uma
+amiga, Luciana. Ela não é formada em História e o professor de “Projetos de pesquisa”, no mestrado,
+demonstra intolerância com não iniciados.
+O que ela faz, aconselhada por Bento? Ela faz consulta informal ao Chat GPT. Suponhamos que o
+primeiro objetivo específico de Joceneide cunha seja o mesmo anunciado no anteprojeto de Luciana. Veja
+o resultado desta simulação no quadro 2.
+Quadro 2.
+Luciana:
+Que tipo de fontes (considerados os seus suportes materiais) são necessárias para eu cumprir este
+objetivo específico do meu projeto de pesquisa submetido ao mestrado em história? Objetivo: Descrever
+as condições socioeconômicas experimentadas pelos africanos em Sergipe, em meados do século XIX.
+Identificar quantidade e ocupação das populações africanas em Sergipe, em meados do século XIX.
+Chat GPT:
+Para cumprir este objetivo específico do seu projeto de pesquisa, você precisará de uma variedade de
+fontes primárias e secundárias para obter uma visão abrangente das condições socioeconômicas dos
+africanos em Sergipe durante o século XIX. Aqui estão alguns tipos de fontes que você pode considerar:
+1.   Documentos oficiais: Isso pode incluir censos, registros de nascimento e morte, registros de
+casamento, registros de propriedade e outros documentos governamentais. Esses documentos podem
+[p. 4]
+fornecer informações valiosas sobre a população africana, como números de população, ocupações e
+condições de vida.
+2. Arquivos e documentos históricos: Estes podem incluir cartas, diários, jornais, e outros
+documentos do período que podem oferecer uma visão em primeira mão das condições socioeconômicas
+dos africanos em Sergipe.
+3. Trabalhos acadêmicos: Livros e artigos acadêmicos sobre a história dos africanos em Sergipe ou
+no Brasil durante o século XIX podem fornecer informações úteis e contextuais.
+4.   Fontes orais: Entrevistas ou depoimentos de descendentes de africanos que viveram em Sergipe
+durante o século XIX podem fornecer informações valiosas. Embora isso possa ser mais difícil devido ao
+período de tempo, ainda pode ser possível encontrar informações orais relevantes.
+5.    Documentos legais e judiciais: Registros de tribunais e documentos legais, como testamentos,
+contratos, escrituras e processos judiciais, podem fornecer informações sobre a situação socioeconômica
+dos africanos na época.
+6.    Fontes arqueológicas e materiais: Artefatos, estruturas ou restos humanos de sítios arqueológicos
+podem fornecer informações sobre o modo de vida, a dieta, a saúde e outras condições socioeconômicas
+dos africanos em Sergipe durante o século XIX.
+7.    Fontes cartográficas: Mapas históricos de Sergipe e do Brasil durante o século XIX podem ajudar
+a entender a distribuição geográfica da população africana.
+Lembre-se, é importante usar uma combinação de fontes primárias e secundárias para obter uma imagem
+completa e precisa da situação que você está pesquisando. A análise crítica e a corroboração de fontes
+também são fundamentais para a pesquisa histórica.
+Observem o resultado do GPT. Ele apresentou uma tipologia de fontes classificadas sob diferentes
+critérios. Tudo misturado. Isso é um erro. Ele tipifica as fontes partir da relação público/privado
+(documentos oficiais), corrente/permanente (documentos históricos), científico/não científico (trabalhos
+acadêmicos), expressão linguística/expressão de grandezas (fontes orais), legislativo/judiciário ou
+emergência do poder (documentos judiciais), gênero textual (fontes cartográficas) e controle da distância
+(fontes primárias e secundárias.
+Esse erro, contudo, não significa um pecado capital para a pesquisa. O site respondeu como o senso
+comum dos historiadores, ou seja, sem precisão.
+Com boa vontade do orientador ou consulta a um manual especializado (após resposta do Chat), Luciana
+descobrirá que precisa ler mais sobre critérios de classificação de fontes e consumir uns dois capítulos de
+livro sobre temas como “distância e objetividade” e “realismo ontológico”.
+Por ora, as descrições de cada sugestão abrirão uma avenida em sua mente e ela poderá, de modo
+descansado, imaginar a natureza, a quantidade, o grau de acesso e as potencialidades de uso de fontes que
+estão à sua disposição para cumprir aquele objetivo específico da pesquisa.
+Suponhamos, agora, que Luciana está a redigir as estratégias de leitura de fontes e de legitimação da
+leitura dessa fonte, visando o cumprimento o referido objetivo de pesquisa: “Descrever as condições
+socioeconômicas experimentadas pelos africanos em Sergipe, em meados do século XIX. Identificar
+quantidade e ocupação das populações africanas em Sergipe, em meados do século XIX.”
+Claro que ela tem ideia do que seja um livro de batismo. Ela nunca viu um, mas imagina ser um livro
+físico (encadernado de folhas manuscritas e numeradas) que contém centenas de textos escritos sob a
+mesma grade diplomática (protocolos sintáticos de escrita), cuja unidade exemplar cada um de nós guarda
+com cuidado e a designa por “certidão de nascimento”.
+Claro também que ela sabe ler o seu registro de batismo e reconhece os locais onde estão o seu nome,
+datas tópica e cronológica de nascimento, nome dos pais ou responsáveis, cidade de registro etc.
+Mas, como transformar dados contidos nos testemunhos oficiais de nascimento de africanos em
+conhecimento proposicional sobre a identidade dos africanos? Como sabê-lo se os professores que ela
+conhece trabalham apenas com testemunhos orais ou manifestações nas redes sociais? Como sabê-los se
+os professores da graduação, irresponsavelmente, declararam que quem trabalha com documentação
+arquivística é “historiador positivista”?
+Aqui, novamente, ela pode lançar mão do Chat GPT para iniciar uma aproximação com os modos
+qualificados de capturar e processar informação histórica. Veja no quadro 3.
+[p. 5]
+Quadro 3.
+Luciana:
+Liste as habilidades eu tenho que possuir para extrair informações de livros de batismos em igrejas do
+século XIX, no interior de Sergipe, de modo a cumprir o seguinte objetivo: “Identificar situações
+estratégias mediadoras da criação de identidades entre africanos.” Em seguida, me indique disciplinas
+e/ou técnicas e/ou ciências especializadas nessas habilidades e algumas das regras que elas empregam
+para legitimar academicamente os seus resultados.
+Chat GPT:
+Para extrair informações de livros de batismos em igrejas do século XIX e identificar situações
+estratégicas mediadoras da criação de identidades entre africanos, você precisará de uma variedade de
+habilidades interdisciplinares. Aqui estão algumas delas, juntamente com as disciplinas correspondentes
+que fornecem essas habilidades:
+1.    Habilidades de leitura e interpretação de documentos históricos: É crucial ser capaz de ler e
+interpretar adequadamente documentos históricos. Isso inclui entender a linguagem e a caligrafia da
+época, bem como o contexto cultural e histórico em que os documentos foram criados. Disciplinas como
+a Paleografia (que estuda estilos de escrita antigos) e a História podem ajudar a desenvolver essas
+habilidades.
+2.   Habilidades de pesquisa histórica: Para realizar a pesquisa de forma eficaz, você precisa saber
+como identificar, localizar e analisar fontes primárias e secundárias. A disciplina de Metodologia da
+Pesquisa Histórica é fundamental para aprender estas habilidades.
+3.    Habilidades de análise crítica: A habilidade de analisar criticamente as fontes e tirar conclusões
+baseadas em evidências é crucial. Isto inclui ser capaz de identificar possíveis vieses, avaliar a
+confiabilidade das fontes e sintetizar informações de várias fontes. As disciplinas de História, Filosofia e
+Crítica Textual podem ajudar a desenvolver essas habilidades.
+4.    Conhecimento de história africana e diáspora africana: Para entender as “situações estratégicas
+mediadoras da criação de identidades entre africanos”, é essencial ter um bom entendimento da história
+africana e da diáspora africana. Isso inclui compreender as culturas africanas, a história do comércio de
+escravos e as experiências de africanos no Brasil. Disciplinas como História Africana, Estudos Africanos
+e Estudos da Diáspora Africana são relevantes aqui.
+5.    Habilidades de análise sociocultural: Para entender como as identidades são formadas e
+negociadas em contextos sociais e culturais, é importante ter habilidades de análise sociocultural. A
+Sociologia, a Antropologia Cultural e a Psicologia Social são disciplinas que podem ajudar a desenvolver
+essas habilidades.
+Em termos de legitimar academicamente seus resultados, existem algumas regras gerais que você deve
+seguir, independentemente da disciplina:
+·    Citação de fontes: Sempre cite suas fontes corretamente. Isso dá crédito aos autores originais e
+permite que outros verifiquem suas fontes.
+·     Corroboração de fontes: Sempre que possível, use várias fontes para corroborar suas descobertas.
+Isso ajuda a aumentar a confiabilidade de suas conclusões.
+·     Reflexividade: Seja reflexivo sobre suas próprias perspectivas e possíveis vieses que você pode
+trazer para a pesquisa.
+·     Revisão por pares: Submeter seu trabalho à revisão por pares pode ajudar a garantir a qualidade e
+a validade de suas descobertas.
+·     Ética na pesquisa: Certifique-se de conduzir sua pesquisa de maneira ética, respeitando as pessoas
+Observe a contribuição do GPT. Como afirmei, é uma aproximação com os mundos qualificados sobre a
+matéria. Ele lista habilidades e ela deve avaliar se as possui ou não. Ele lista disciplinas de formação
+superior e ela deve avaliar se vai cursá-las eventualmente ou não. Ele cita ciências e ela deve avaliar se
+tem alguma familiaridade e predisposição para leituras genéricas ou não.
+Na pior das hipóteses, ele oferece a Luciana os qualificativos básicos para anunciar as estratégias
+metodológicas. Assim, no projeto, por exemplo, “Paleografia” vira “método paleográfico” e “crítica
+textual” vira “método da crítica histórica” ou “método da crítica textual”.
+[p. 6]
+Além disso, na pior das hipóteses, o GPT oferece princípios e valores que legitimam e potencializam a
+credibilidade dos prováveis resultados dos seus exames de fontes. Assim, seja pelo método da crítica
+textual, seja pelo método da paleografia, você deverá, sempre: informar ao leitor de onde retirou a
+informação; esforçar-se para usar mais que uma fonte para uma inferência e sempre em comparação por
+identidade ou contraste, esforçar-se para controlar seus próprios impulsos ideológicos de afirmar antes de
+verificar e esforçar-se para considerar a crítica efetuada pelos avaliadores.
+Por fim, na pior das hipóteses, o GPT sugere áreas do conhecimento onde você pode buscar os conceitos
+orientadores da interpretação, seja para a constituição de acontecimentos, seja para a inferência em termos
+de questão central. Observe como a IA direciona você, que está investigando “identidades”, para os
+campos da Sociologia, Antropologia Cultural e da Psicologia Social. (Vamos aprofundar este assunto no
+próximo tópico).
+Agora, tente fazer o mesmo. Tente responder à seguinte questão: “quais habilidades são necessárias para
+localizar tal fonte, reconstruí-la, lê-la e processar as informações que potencialmente me auxiliam a
+cumprir tal objetivo específico, de modo que o emprego de tais habilidades seja legitimado pelos
+especialistas das respectivas áreas que as criaram? Em outros termos, de quis métodos necessito lançar
+mão para transformar indícios em fontes de informação confiável?
+Se ainda sentir dificuldades para iniciar, observe o exemplo de Joceneide Cunha. Quando ela afirma
+empregar “identidade contrastiva” de Barth para descrever as identidades de africanos em Sergipe no
+século XIX (em outros termos, para realizar o objeto de estudo), ela necessita de outros elementos que
+tornem inteligível o seu esforço e a sua competência para cumprir este objetivo.
+Estes outros meios são habilidades de produzir informações, ou seja, de ler fontes ou de transformar texto
+ouvidos, imagens físicas capturadas a olho nu ou por observação de fotos, filmes, artefatos e paisagens
+em textos escritos.
+Quando Cunha abre um livro de batismos, custodiado pela casa paroquial de uma Igreja do século XIX,
+ela sabe que a informação está distribuída em fragmentos de textos cursivos, escrito à mão, com
+vocabulário e regras gramaticais específicas, com protocolos textuais de posicionamento pré-fixado dos
+dados sobre quem se batiza, seus pais, padrinhos e que os batiza, onde e quando, por exemplo.
+Ao conjunto de habilidades de identificar autoria, datas tópica e cronológica, de transcrever corretamente
+os nomes e topônimos, de preencher lacunas ou concluir hipoteticamente sobre dados ausentes ela pode
+designá-los com as expressões “métodos investigação paleográfica” e ou “métodos de investigação
+diplomática.”
+Quando a mesma autora vai ao Arquivo do Poder Judiciário, consulta inventários analíticos e repertórios
+por autor, ano, lugar, comarca etc., quando faz notações de localização das peças no acervo (fundo, série
+etc.) que tratam de crimes e inventários de bens, ela está empregando “métodos de investigação
+arquivística.”
+E se, por fim, ela enveredasse pelas análises das imagens de São Benedito (um exemplo) que apadroavam
+irmandades de gentes pretas em Sergipe, no século XIX, buscando imaginar possibilidades de
+identificação que essas gentes pudessem estabelecer entre o seu cotidiano e os atributos e cores
+características da referida imagem, ela estaria empregando “métodos de investigação semiótica.”
+Assim, mesmo que ela não dominasse todos esses meios de criação e/ou leitura de fontes e de criação
+e/ou processamento de informações, ela teria que nominá-los no projeto, como sugerido didaticamente no
+quadro 2.
+E não somente os “métodos”, mas todo o arsenal de instrumentos que os operadores desses métodos
+compartilham entre si para transformar estatuetas, edificações, instrumento de castigo expostos em
+museus em dados comunicados por textos escritos, que por sua vez são transformados em conhecimento
+histórico proposicional: softwares de busca bibliográfica, de análise de textos, de banco de dados, de
+correção de texto e, em outros casos, roteiros de entrevista, softwares de conversão de falas ou vídeos em
+texto escrito, técnicas de datação de vestígios materiais. Todos esses instrumentos devem ser listados no
+projeto de pesquisa, sempre relacionados à série mencionada acima: métodos, prováveis informações,
+prováveis fontes e objetivos específicos, como no idealizado quadro 4.
+Quadro 4.
+                                            Prováveis                Prováveis        Objetivos
+Métodos
+                                            informações              fontes           específicos
+[p. 7]
+                      Habilidades,
+Técnicas e
+                      conceitos e regras de
+instrumentos
+                      validação
+                                                                    Teses,
+                                                                    dissertações,
+Leitura e                                                                              Descrever as
+                                                                    monografias,
+interpretação de                              Dados totais sobre as                    condições
+                                                                    livros e
+textos bibiográficos Métodos                  populações livre e                       socioeconômicas
+                                                                    capítulos de
+                     bibliográficos e         escrava e suas                           experimentadas
+Análise de                                                          livro sobre
+                     estatísticos             respectivas ocupações                    pelos africanos em
+conteúdo                                                            história
+                                              no mundo da produção.                    Sergipe, em meados
+                                                                    econômica de
+Análise estatística                                                                    do século XIX.
+                                                                    Sergipe no
+                                                                    século XIX.
+
+Busca, leitura e                            Dados detalhados sobre
+                                                                                       Identificar
+processamento de                            as populações livre e
+                                                                                       quantidade e
+documentos                                  escrava, suas
+                     Métodos arquivísticos,                        Testamentos e       ocupação das
+arquivísticos                               respectivas ocupações
+                     paleográficos e                               inventários de      populações
+                                            e potencialidades para
+Leitura, transcrição diplomáticos                                  bens.               africanas em
+                                            a formação de
+e edição de                                                                            Sergipe, em meados
+                                            comunidades e
+manuscritos                                                                            do século XIX.
+                                            identidades.
+                                              Dados sobre os
+Leitura e                                     demarcadores             Imagens de
+interpretação de                              identitários (africanos, santos
+                                                                                     Identificar “nações”
+imagens em                                    angola, jege…) e os      padroeiros de
+                    Métodos semióticos                                               de africanos em
+diferentes e                                  seus instrumentos de irmandades de
+                                                                                     Sergipe.
+progressivos níveis                           criação e consolidação negros e/ou
+de abstração                                  (compadrio, filiação a pardos.
+                                              irmandades).
+Agora, tente fazer o mesmo, respondendo: “quais habilidades são necessárias para localizar tal fonte,
+reconstruí-la, lê-la e processar as informações que potencialmente me auxiliam a cumprir tal objetivo
+específico, de modo que o emprego de tais habilidades seja legitimado pelos especialistas das respectivas
+áreas que as criaram? Em outros termos, quais métodos necessito lançar mão para transformar indícios
+em fontes de informação confiável?
+
+
+Teoria e método
+Esta última incerteza (a da leitura da fonte) nos leva ao segundo e último tópico da sessão de hoje: teoria
+e método. A expressão é genericamente traduzida como quatro teórico, estratégias ou procedimentos
+teórico-metodológicos, metodologia ou quadro teórico-metodológico.
+Não há problema em tomá-las individualmente ou combinadas. Há dezenas de situações, no presente dos
+cursos de graduação no Brasil e no passado distante da história da historiografia europeia onde método é
+tomado por teoria e vice-versa (Freitas, 2020, p.154-202) Aqui, “teoria” é compreendida como “conjunto
+de proposições estruturadas que medeiam a resolução de um problema ou o julgamento acerca de
+determinada situação investigativa.” (Freitas, 2021, p.27).
+Quando Joceneide Cunha declara que quer “descrever as condições socioeconômicas experimentadas
+pelos africanos em Sergipe, em meados do século XIX” e que para isso terá que “identificar quantidade e
+ocupação das populações africanas em Sergipe, em meados do século XIX”, “identificar situações
+estratégias mediadoras da criação de identidades entre africanos” e “identificar “nações” de africanos em
+Sergipe” ela está teorizando, ou seja, ela está articulando proposições (a frase “é necessário identificar
+‘nações’ de africanos em Sergipe” é uma proposição) com vistas ao cumprimento de um objetivo; ela está
+mobilizando conceitos isolados e/ou combinados para comunicar sua intenção (seu objetivo geral).
+Observem a intencionalidade e a especificidade das palavras empregadas no problema e no objetivo de
+pesquisa. Lá está escrito “identidade” e não “representação” ou “subjetividade”. Isso faz toda a diferença.
+Quando ela escreve “identidade” não está querendo comunicar qualquer “caráter de ser o que é” (uma
+[p. 8]
+autorrepresentação, uma autoimagem ou uma subjetividade). Ela já está trabalhando com um defensor de
+“caráter de ser”: identidade com processo de significação fundado nas diferenças e nas limitações
+(identidade contrastiva de F. Barth). Identidade é um conceito e os conceitos são os insumos das teorias.
+Daí concluirmos que o primeiro elemento do quadro teórico de Joceneide Cunha, nesta pesquisa, é o
+conceito de “identidade”, como definida por F. Barth.
+Agora, tente fazer o mesmo. Questione-se: qual conceito básico está explícito no seu problema de
+pesquisa ou no objetivo geral? Descobriu?
+Você não é obrigado a conhecer as variações do seu significado desse conceito e suas respectivas autorias.
+Para isso existe também a revisão da literatura.
+Mas é importante que tenha convicção sobre o conceito-chave implícito ou explícito no problema ou no
+objetivo geral da pesquisa. Diga assim: Analogamente ao trabalho de Joceneide cunha, que investiga
+“identidades” de africanos no século XIX, eu investigo …, no tempo “x” e no espaço “y” .
+As ferramentas de inteligência artificial podem ajudar nesta tarefa? Podem sim!! Mas é importante que
+relembre todas as precauções de uso listadas até aqui.
+Suponhamos que a nossa Luciana esteja inventariando discursos e práticas identitárias de brincantes do
+Reisado da comunidade onde mora e não tenha a mínima ideia de onde buscar os significados desse
+conceito que é central na sua questão, objetivo geral e objetivos específicos. Ela pode operar por níveis e
+etapas, como exemplificado nos quadros seriados 5, 6, 7 e 8.
+Quadro 5.
+Luciana:
+Quais disciplinas exploram de modo mais frequente e denso o conceito de identidade?
+Chat GPT:
+O conceito de identidade é explorado por várias disciplinas, cada uma abordando-o de uma perspectiva
+única. Aqui estão algumas das principais disciplinas que frequentemente exploram o conceito de
+identidade de maneira intensiva:
+1. Psicologia: A Psicologia explora a identidade do ponto de vista individual, examinando como a
+autoimagem, a autoestima e o autoconceito se desenvolvem e mudam ao longo do tempo. A Psicologia
+Social e a Psicologia do Desenvolvimento são subdisciplinas particularmente focadas na identidade.
+2. Sociologia: A Sociologia estuda a identidade em um contexto social mais amplo, analisando como as
+identidades são formadas e influenciadas pela sociedade e cultura. Subcampos como a Sociologia da
+Identidade e a Sociologia da Cultura são particularmente relevantes aqui.
+3. Antropologia Cultural: Esta disciplina examina a identidade em termos de cultura, tradições e rituais.
+Os antropólogos culturais estudam como as identidades são criadas, mantidas e transformadas dentro de
+diferentes culturas e sociedades.
+4. Estudos de Gênero e Sexualidade: Estes campos exploram a identidade em termos de gênero e
+sexualidade, analisando como essas identidades são construídas, experimentadas e percebidas na
+sociedade.
+5. Estudos Étnicos e Raciais: Estes campos examinam a identidade em termos de raça e etnia,
+estudando como essas identidades são construídas, vivenciadas e percebidas, e como elas interagem com
+estruturas de poder e desigualdade.
+6. Filosofia: A Filosofia explora a identidade a partir de uma perspectiva conceitual e teórica, lidando
+com questões como o que significa ter uma identidade e como a identidade se relaciona com outras
+categorias filosóficas como a consciência, o self e a existência.
+7. Estudos da Diáspora e Estudos Pós-coloniais: Esses campos examinam como a identidade é
+moldada por experiências de migração, colonização e descolonização.
+Quadro 6.
+
+
+Luciana:
+Sugira publicações em livro, produzidas nos últimos cinquenta anos, que tenham por objeto central os
+[p. 9]
+significados do conceito de identidade.
+Chat GPT:
+Cada uma dessas disciplinas tem sua própria maneira de conceituar e estudar a identidade, e todas
+oferecem perspectivas valiosas que podem contribuir para uma compreensão mais completa do conceito.
+Aqui estão alguns livros dos últimos cinquenta anos que exploram o conceito de identidade de maneiras
+significativas. Cada um deles aborda o tema de uma perspectiva única, oferecendo insights valiosos sobre
+o conceito de identidade:
+1. “Identity: Youth and Crisis” por Erik H. Erikson (1968): Embora este livro tenha mais de cinquenta
+anos, Erikson foi um dos primeiros psicólogos a explorar o conceito de identidade de forma intensiva.
+Seu trabalho continua sendo uma referência importante no campo.
+2. “The Saturated Self: Dilemmas of Identity in Contemporary Life” por Kenneth J. Gergen (1991): Este
+livro explora o conceito de identidade na era moderna, argumentando que a identidade se tornou
+“saturada” devido à abundância de informações e influências.
+3. “Black Skin, White Masks” por Frantz Fanon (1952): Este livro é uma análise seminal da identidade
+racial e do colonialismo. Ainda que tenha mais de 50 anos, a obra continua sendo extremamente
+relevante e influente.
+4. “Gender Trouble: Feminism and the Subversion of Identity” por Judith Butler (1990): Este livro
+influente explora a construção social da identidade de gênero e é uma leitura essencial para os estudos de
+gênero.
+5. “The Social Construction of Reality: A Treatise in the Sociology of Knowledge” por Peter L. Berger e
+Thomas Luckmann (1966): Este livro discute como a realidade social é construída e como isso afeta
+nossa identidade.
+6. “Imagined Communities: Reflections on the Origin and Spread of Nationalism” por Benedict
+Anderson (1983): Anderson explora o conceito de identidade nacional neste livro, argumentando que as
+nações são “comunidades imaginadas”.
+7. “The Presentation of Self in Everyday Life” por Erving Goffman (1959): Goffman usa a metáfora do
+teatro para discutir como as pessoas criam e apresentam suas identidades sociais.
+8. “Who Am I? The 16 Basic Desires that Motivate Our Actions and Define Our Personalities” por
+Steven Reiss (2000): Este livro de psicologia discute 16 desejos básicos que motivam nossas ações e
+moldam nossas identidades.
+9. “The Location of Culture” por Homi K. Bhabha (1994): Este trabalho influente de teoria pós-colonial
+explora questões de identidade cultural, hibridismo e ambivalência.
+10. “Multitude: War and Democracy in the Age of Empire” por Michael Hardt e Antonio Negri (2004):
+Este livro discute a ideia de identidade coletiva na era da globalização.
+Estes livros abrangem uma gama de disciplinas e abordagens, cada um oferecendo uma perspectiva única
+sobre o conceito de identidade.
+Quadro 7.
+Luciana:
+Suas sugestões são muito boas, mas gostaria de indicações e livro publicados em língua portuguesa.
+Chat GPT:
+Claro, aqui estão algumas sugestões de livros que abordam o conceito de identidade e que estão
+disponíveis em português. Note que algumas das obras podem ter sido traduzidas para o português e não
+foram necessariamente escritas nesse idioma:
+1. “Identidade” por Zygmunt Bauman (2004)
+Este livro explora como a identidade se tornou um objeto de consumo na sociedade moderna e como isso
+afeta a forma como nos vemos e interagimos com os outros. Bauman é um sociólogo renomado, e sua
+visão sobre identidade é considerada influente.
+2. “A Identidade Cultural na Pós-modernidade” por Stuart Hall (2006)
+[p. 10]
+Este livro é uma análise abrangente do conceito de identidade cultural na era pós-moderna. Hall explora
+como a globalização e outras forças sociais mudaram a forma como concebemos a identidade e o que
+isso significa para a sociedade contemporânea.
+3. “Quem Somos Nós: Desafios à Identidade Americana” por Samuel P. Huntington (2004)
+Huntington, um politólogo famoso, aborda a questão da identidade americana neste livro, analisando a
+forma como a identidade dos EUA tem evoluído ao longo do tempo e as forças que moldam essa
+identidade.
+4. “Identidade e Violência: A ilusão do destino” por Amartya Sen (2006)
+Neste livro, Sen examina a relação entre identidade e violência, argumentando que a forma como
+percebemos nossa identidade pode ter implicações sérias para conflitos e violência em todo o mundo.
+5. “A construção social da realidade” por Peter L. Berger e Thomas Luckmann (1966)
+Embora este livro seja um pouco mais antigo, é uma leitura fundamental para entender como a identidade
+é construída socialmente. Berger e Luckmann argumentam que a realidade é socialmente construída e
+que nossa identidade é formada por essas construções sociais.
+Por favor, verifique a disponibilidade dessas obras em sua região e se elas foram atualizadas
+recentemente. Além disso, é sempre uma boa ideia verificar a relevância desses livros para o seu
+propósito específico antes de adquiri-los.
+Quadro 8.
+Luciana:
+Faça um esquema com distintos significados de identidade, acompanhado dos seus respectivos
+autores/especialistas, que são adequáveis ao objetivo que se segue e coerentes com a visão de mundo do
+autor, ou seja, de que a dinâmica da vida obedece, dominantemente, à luta de classes. Objetivo central:
+mapear e confrontar discursos e práticas identitárias sobre a o folguedo “Reisado”, produzidas pelos
+brincantes, produzidas pelos comunitários que o experimentam e produzidas pelo poder público que o
+patrocina.
+Chat GPT:
+O conceito de identidade é multifacetado e abordado de diversas maneiras por diferentes autores e
+especialistas. No contexto de seu projeto, e considerando a visão de mundo de que a dinâmica da vida
+obedece, dominantemente, à luta de classes, a identidade pode ser vista como um produto das relações
+sociais e das estruturas de poder. Aqui está um esquema dos diferentes significados de identidade que
+podem ser relevantes para o seu trabalho:
+1. Identidade como construção social (Berger e Luckmann): A identidade é construída através das
+interações sociais e está sujeita a mudanças contínuas. No contexto do Reisado, diferentes atores sociais
+(brincantes, comunidade, poder público) podem construir e representar a identidade do folguedo de
+maneiras diferentes.
+2. Identidade como performance (Erving Goffman, Judith Butler): A identidade é “performada” através
+de ações e comportamentos e pode ser vista como uma série de “performances” que são moldadas por
+normas e expectativas sociais. No Reisado, a performance pode ser um meio importante de expressão de
+identidade.
+3. Identidade como resistência (Frantz Fanon, Stuart Hall): A identidade pode ser uma forma de
+resistência contra as estruturas de poder dominantes. No contexto do Reisado, a identidade do folguedo
+pode ser vista como uma forma de resistência contra as formas dominantes de cultura e poder.
+4. Identidade como produto do capitalismo (Karl Marx): Na perspectiva marxista, a identidade é
+fortemente influenciada pelas relações de classe e pelas estruturas de poder capitalistas. O patrocínio do
+poder público ao Reisado pode ser visto como uma forma de cooptação ou de exploração cultural dentro
+de uma estrutura de poder capitalista.
+5. Identidade como hibridismo cultural (Homi K. Bhabha): A identidade é frequentemente
+caracterizada pela mistura e interseção de diferentes culturas e tradições, o que Bhabha chama de
+“hibridismo”. O Reisado, como uma forma de folguedo, pode ser visto como um exemplo de hibridismo
+cultural.
+6. Identidade e hegemonia (Antonio Gramsci): Identidades são formadas dentro de estruturas de poder
+[p. 11]
+hegemônicas e são muitas vezes usadas para manter a ordem social existente. O patrocínio do poder
+público ao Reisado pode ser analisado à luz da teoria da hegemonia de Gramsci.
+Esses conceitos de identidade podem fornecer uma estrutura útil para mapear e confrontar os discursos e
+práticas identitárias em torno do Reisado.
+
+
+
+Conclusões
+Nesse nosso encontro de hoje, reiterei a importância do problema de pesquisa como deflagrador de
+qualquer projeto de investigação histórica.
+Tentei demonstrar que a relação lógica entre problema, objetivos gerais, objetivos específicos também
+determina a escolha das fontes de informação.
+Da mesma forma, tentei demonstrar que os conceitos que realizam o objeto já estão implícitos no
+enunciado da questão principal. Não é necessário que você conheça as mais citadas possibilidades de
+significação, mas é fundamental que tenha consciência sobre o conceito ou o insumo teórico que realiza o
+seu objeto.
+Por fim, tentei convencê-los de que o anúncio de métodos ou técnicas ou estratégias de pesquisa ganham
+coerência com os elementos do projeto anunciados até aqui quando somos conscientes das habilidades
+necessária para a leitura e o processamento das potenciais informações contida nas fontes elencadas para
+o cumprimento de cada objetivo específico.
+Distante de um especialista ou de um legitimado manual, todas estas tarefas são auxiliáveis com o
+emprego de IA.
+Elas não configuram “a autoridade acadêmica” a ser seguida cegamente. Contudo, da mesma forma que
+ouvimos um professor mais graduado ou mais experimentado, que compartilha experiências de pesquisa e
+que faz sínteses de procedimentos e teorias em uma aula de 50 minutos, aprofundando conhecimentos nos
+artigos, livros e vídeos de entrevistas e conferências, as ferramentas de IA são um excelente auxiliar de
+pesquisa para quem se inicia na construção do seu primeiro projeto de investigação.
+
+
+Referências
+DE CERTEAU, Michel. O estabelecimento das fontes ou a redistribuição do espaço. In: A escrita da
+História. Rio de Janeiro: Forense-Universitária, 1982. p.74-79.
+FREITAS, Itamar. As fontes históricas e os seus usos. Resenha Crítica. Aracaju/Crato, 09 maio 2023.
+Disponível em <https://www.resenhacritica.com.br/a-cursos/fontes-historicas-significados-tipificacoes-e-
+usos/>.
+FREITAS, Itamar. Definições, fins e operações do methodos. In: Uma introdução ao método histórico.
+Aracaju: Criação, 2020. p.154-202. <https://www.resenhacritica.com.br/a-cursos/as-fontes-historicas-e-
+os-seus-usos/>.
+FREITAS, Itamar. Uma introdução às teorias da História. Aracaju: Criação, 2021. Disponível em
+<https://www.academia.edu/84500084/Uma_introducao_as_teorias_da_Historia_Itamar_Freitas_2021>.
+SANTOS, Joceneide Cunha dos. Negras(os) da Guiné e de Angola: nações africanas, vivências e
+sociabilidades em Sergipe (1720-1835). Salvador: Editora da Ufba, 2021.
+
+
+Para citar este texto
+FREITAS, Itamar. Produzindo projetos de pesquisa histórica com Inteligência Artificial: das fontes ao
+quadro teórico. Resenha Crítica. Aracaju/Crato, 17 maio, 2023. Disponível em
+<https://www.resenhacritica.com.br/todas-as-categorias/produzindo-projetos-de-pesquisa-historica-com-
+inteligencia-artificial-das-fontes-ao-quadro-teorico/>.
+
+
+3. TERCEIRA SESSÃO   [linhas 5226–5805]
+
+Produzindo projetos de pesquisa histórica com Inteligência Artificial: da revisão da literatura à redação
+final
+18 de maio de 2023 | 0
+[p. 111]
+A mística do mestrado 3 | Imagem: IF/IA/Midjourney (2023)
+
+
+Introdução
+Colegas, bem-vindos à terceira e última sessão da oficina “Produzindo projetos de pesquisa histórica com
+Inteligência Artificial.”
+Hoje, vamos explorar mais dois elementos básicos da estrutura de um projeto de pesquisa: revisão da
+literatura e cronograma de atividades. Vamos também tratar da ordenação destes elementos e da revisão
+final do projeto.
+Espero que, ao final desta seção, você esteja capacitado a inventariar um conjunto mínimo de literatura
+especializada sobre o seu problema de pesquisa, de modo a revisar os principais elementos do projeto e a
+produzir um cronograma de atividades realista.
+Para que a meta seja atingida, é necessário predisposição da sua parte, no sentido de inventar e
+experimentar a partir dos seus interesses e carências, sem olhar para os lados (livre do preconceito com
+teorias divergentes).
+Este encontro tem a duração de 120 minutos e exige o livre acesso ao Novo Bing e/ou ao Chat GPT.
+
+
+1. A revisão da literatura
+Revisão da literatura é um procedimento e um gênero textual. No projeto, ele é apenas um procedimento
+ou um elemento estruturante. Com procedimento, ele se configura como uma breve investigação que gera
+um texto de breves parágrafos, buscando responder à questão: “O que os especialistas no meu
+tema/problema de pesquisa declaram sobre a matéria que podem auxiliar na correção e no melhoramento
+do meu projeto?
+Tal procedimento possui uma ordem: 1. seleção de pesquisas originais no banco de teses da CAPES; 2.
+simulações de consulta à exaustão, com o emprego dos descritores selecionados a partir do campo
+semântico das categorias expressas no problema de pesquisa; 3. montagem de planilhas com listagem de
+referências completas dos textos selecionados como potenciais fontes; 4. análise do potencial heurístico
+das fontes a partir dos títulos e produção de texto sobre esta análise; 5. análise das fontes a partir das
+carências informacionais e teórico-metodológicas imediatas do autor da revisão e produção de texto sobre
+esta análise; 6. listagem dos possíveis avanços no projeto inicial, proporcionados pela leitura desses
+trabalhos especializados.
+[p. 112]
+Vamos tomar um problema de pesquisa daqui mesmo desta sala, que emergiu na segunda sessão desta
+oficina: Qual o poder dos sacerdotes católicos sobre a configuração do Terno de Reis de Aguada-BA, no
+período de 1980-2005?
+Responder à questão é uma tarefa de quem a propôs. Mas a pesquisadora, aqui presente, não vai dar esta
+resposta solitariamente. Não vai porque o conhecimento é social e historicamente construído e precisa de
+pares para legitimá-lo. Não vai porque, se assim proceder, corre o risco de “descobrir” o que já foi
+“descoberto”. Não vai porque pode repetir erros na pesquisa que já foram corrigidos por seus
+antecessores. Não vai porque pode deixar lacunas no seu trabalho que já foram preenchidas por outros
+autores e assim por diante. Por esses tantos motivos, a pesquisadora deve conhecer as autoridades na
+matéria da qual trata a sua questão.
+E por conhecer as autoridades, entendam: conhecer os autores, seus nomes, filiações institucionais,
+políticas e de campo acadêmico. Ela deve conhecer as questões que eles colocam sobre o tema, as
+respostas que apresentam sobre essas questões, as fontes empregadas para colher dados, os métodos de
+leitura das fontes e os conceitos usados para interpretar os dados extraídos das fontes e para fazer
+afirmações relativamente generalizadoras.
+Esse rol de objetos do conhecimento constituem o núcleo das questões que ela vai fazer às fontes
+selecionadas para a revisão da literatura. Quais dessas questões devem orientar a leitura das fontes
+especializadas? Somente você pode decidir sobre. Se tem convicção sobre o que quer fazer, responder a
+uma demanda por identidade do Terno de Reis ou narrar a trajetória deste mesmo grupo, faz questões
+básicas (quem escreveu, quando escreveu, qual questão e qual resposta à questão) e supre, em seguida,
+sua carência de orientação (o quadro teórico, a metodologia etc.). Se não tem convicção sobre o que quer
+buscar, faz um questionário ampliado: autoria; local de produção; questão central; argumento central
+(resposta à questão); relação entre objetivos específicos; tipologia de fontes e métodos de leitura de
+fontes; relação entre hipóteses e categorias interpretativas.
+Mas, onde encontrar essa literatura? Aconselho sempre iniciar com um inventário de textos no Banco de
+Teses e Dissertações da CAPES. Somente depois, você pode buscar informações nos artigos de revista,
+em conferências e entrevistas autorais depositadas em sites de vídeos e podcasts, em livros e capítulos de
+livro. Esta ordem dos elementos, não raro, indica uma ordem de credibilidade levada em conta pelos
+examinadores de projetos. Assim, não tendo tempo para uma revisão exaustiva, em termos de gênero,
+faça, pelo menos, uma revisão da literatura a partir das teses e dissertações.
+Como selecionar essa literatura? O ponto de partida é a sua questão. No caso em questão, a pesquisa da
+nossa colega de sala já indica que as expressões “igreja católica” e “terno de reis” sugerem campos de
+pesquisa. Essas palavras instauram um campo semântico. No entorno delas encontramos, por exemplo:
+folguedos, grupos folclóricos, reisado, religiosidade, poder religioso.
+Tecnicamente, chamamos estes termos de “descritores” ou “palavra-chave”. São eles que ela deverá
+inserir nas caixas de texto que viabilizam as buscas. Esse exercício se repete dezenas de vezes até você
+encontrar as palavras mais promissoras, as que oferecem trabalhos com títulos ou resumos que maior
+possibilidade de auxílio pode oferecer ao seu projeto de pesquisa.
+Selecionada a literatura, você lerá os textos integralmente. Faça uma litura pragmática. Retire as questões,
+as respostas, as fontes, métodos, quadros teóricos, ou seja, os elementos que estruturam projetos de
+pesquisa. Durante a leitura, faça breves anotações descritivas e valorativas por paráfrase.
+Esses fragmentos de texto seguirão para o seu projeto. Mas serão melhor aproveitados se você fizer
+leitura de modo sistemático e anotar de modo ordenado. Assim, pondo as anotações em planilhas (editores
+de texto ou bancos de dados), você vai perceber que as informações se agrupam, se assemelham e
+indicam regularidades nas respostas dos autores lidos. Essas repetições lhe dão segurança.
+Por outro lado, se você lê e anota, sistematicamente, todas as respostas às questões desses trabalhos, você
+vai perceber (por comparação) os erros de procedimento, os usos equivocados de determinados conceitos,
+enfim, os maiores equívocos e as principais lacunas dessa bibliografia.
+As regularidades e os desvios do conjunto, os erros e acertos, o conhecimento integral e o conhecimento
+lacunar são a chave para você refazer, ampliar ou consolidar o seu projeto. Ao final do resumo da
+literatura e da crítica à literatura, com certeza, a nossa colega que estuda o Terno de Reis dirá: “estou certa
+de que o meu projeto segue os padrões de qualidade das pesquisas concluídas na mesma área.
+Essa convicção é comunicada no projeto com uns poucos parágrafos, estruturados, hipoteticamente, da
+seguinte forma: A relação entre a igreja católica e os folguedos chamados ‘ternos de reis’, no Brasil, é
+[p. 113]
+centenária. Terno de reis é, dominatemente, definido com xxxxxxxxxxxxxxx. A literatura que trata da
+relação ‘igreja católica e folguedos de reisado” se ocupa, dominantemente de xxxxxxxxxxx. Em geral, ela
+questiona sobre xxxxxxxxxxxxx e apresenta teses do tipo xxxxxxxxx. As principais abordagens teórico-
+metodológicas se encaminham para o emprego das fontes xxxxxxxxxxxx, dos métodos xxxxxxxxxxxxxx.
+Consoante as questões dominantes, a maioria dos trabalhos faz uso dos conceitos de xxxxxxxxxxxxxx e
+xxxxxxxxxx. Contudo, tais trabalhos ainda pecam pela falta de xxxxxxxxxx e o uso equívoco de
+xxxxxxxxxxxx. Algumas dessas lacunas o nosso trabalho pretende preencher, lançando mão dos métodos
+xxxxxxxxxx, das fontes xxxxxxxxxx, sob a ótica de xxxxxxxxx e xxxxxxxxxx e dos conceitos de
+xxxxxxxxx e xxxxxxxxxxx. Estamos convictos de que essas decisões podem proporcionar uma ampliação
+do conhecimento sobre xxxxxxxxxx, nos domínios da xxxxxxxxxxx.”
+Com este modelo de texto, repetindo, nossa colega não somente amplia a convicção sobre o que está
+fazendo (e que está respeitando os padrões do seu domínio de pesquisa) como amplia a crença dos
+avaliadores de que ela conhece da matéria e têm condições de levar adiante a pesquisa, caso seja aprovada
+na seleção. [Acesse aqui um guia detalhado que pode inspirar os seus parágrafos de revisão da literatura].
+Onde o Chat GPT pode ajudar? Comentamos ontem que ele não somente auxilia, mas faz quase todo o
+trabalho a depender da qualidade das questões que lhe são atribuídas. Aqui, novamente, informamos que
+ele pode ser um deflagrador da revisão, pode ser um executor da revisão ou um avaliador da sua revisão.
+A escolha é sua, como também são as respectivas implicações éticas. Veja exemplos nos quadros 1, 2 e 3.
+Quadro 1.
+Nossa colega:
+Me dê ideias para eu começar uma revisão da literatura sobre o folguedo intitulado “Terno de reis” ou
+“Reisado”.
+Chat GPT:
+Certamente! A revisão de literatura sobre o “Terno de Reis” ou “Reisado”, um folguedo popular
+tradicional no Brasil, pode ser dividida em várias seções de acordo com os aspectos distintos desse tema.
+Aqui estão algumas sugestões:
+1. Introdução:
+Inicie contextualizando o que é o “Terno de Reis” ou “Reisado”, suas origens e a importância cultural do
+folguedo na tradição popular brasileira. Esta seção serve para orientar o leitor sobre o que esperar na
+revisão da literatura.
+2. Origens e história:
+Apresente a história do “Terno de Reis” ou “Reisado”, explorando suas raízes históricas, sua chegada ao
+Brasil e sua disseminação em diferentes regiões do país. Você pode incluir a influência da cultura
+africana, indígena e portuguesa, e como essas influências moldaram o folguedo ao longo dos séculos.
+3. Características do “Terno de Reis”:
+Descreva as principais características do “Terno de Reis”, incluindo os elementos do folguedo, como a
+música, a dança, os personagens e os figurinos. Explique como esses elementos variam de região para
+região.
+4. Representações culturais e simbólicas:
+Investigue as representações culturais e simbólicas do “Terno de Reis” na sociedade brasileira. Discuta
+como esse folguedo reflete as crenças, os valores e a identidade cultural das comunidades que o realizam.
+5. “Terno de Reis” na contemporaneidade:
+Analise o estado atual do “Terno de Reis”, incluindo os desafios e as oportunidades enfrentados por este
+folguedo na sociedade moderna. Discuta a preservação e a revitalização deste folguedo e seu papel no
+fortalecimento da cultura local.
+6. Conclusão:
+Encerre resumindo os principais pontos abordados em sua revisão da literatura e sugira áreas para futuras
+pesquisas. As conclusões também devem apontar a relevância do “Terno de Reis” como um folguedo que
+mantém viva a cultura popular brasileira.
+[p. 114]
+Lembre-se de que a revisão da literatura deve fornecer um panorama dos principais estudos e discussões
+acadêmicas sobre o “Terno de Reis”, identificando lacunas e oportunidades para futuras pesquisas.
+
+
+Quadro 2.
+Nossa colega:
+Encontrei estas dez dissertações de mestrado sobre “reisado”. Com base nos títulos dessas dissertações,
+me sugira três planos de redação, produzidos sob diferentes critérios, que me possibilitem ler os textos
+ordenadamente e construir o meu texto de revisão também ordenadamente. Seguem os títulos:
+1. FARIAS, RAFAEL ROLIM. Reis Coroados: um olhar sobre a Brincadeira do Reisado dos Irmãos’
+01/05/2011 249 f. Mestrado em ARTES CÊNICAS Instituição de Ensino: UNIVERSIDADE FEDERAL
+DA BAHIA, SALVADOR Biblioteca Depositária: Biblioteca da Escola
+Trabalho anterior à Plataforma Sucupira
+2. LIMA, ANTONIO VAGNER RIBEIRO. Santo Reis mandou dizer pra você me pagar: ritual do
+Reisado do Mutirão’ 26/09/2017 undefined f. Mestrado em ANTROPOLOGIA Instituição de Ensino:
+FUNDAÇÃO UNIVERSIDADE FEDERAL DO PIAUÍ, Teresina Biblioteca Depositária: undefined
+Detalhes
+3. SANTOS, PAULO HENRIQUE LEITÃO DOS. A HISTÓRIA DAS PRÁTICAS CULTURAIS E
+EDUCATIVAS NO REISADO DE CONGO EM JUAZEIRO DO NORTE’ 01/09/2010 120 f. Mestrado
+em EDUCAÇÃO Instituição de Ensino: UNIVERSIDADE FEDERAL DO CEARÁ, FORTALEZA
+Biblioteca Depositária: HUMANIDADES/UFC
+Trabalho anterior à Plataforma Sucupira
+4. MENDES, ELOISA BRANTES BACELLAR. O RITUAL DA VISITA, DO CANTO DO CORPO
+AOS CANTOS DA CASA: PERFORMANCE E ESPETACULARIDADE ATRAVÉS DO REISADO
+DO MULUNGU’ 01/04/2005 246 f. Doutorado em ARTES CÊNICAS Instituição de Ensino:
+UNIVERSIDADE FEDERAL DA BAHIA, SALVADOR Biblioteca Depositária: Bibliotecas da Escola
+de Teatro e Escola de Dança
+Trabalho anterior à Plataforma Sucupira
+5. LIMA, DANIELE DOS SANTOS. O entrelace das fitas: uma narrativa sobre o reisado de Dona
+Derina na Chapada Diamantina’ 14/02/2020 111 f. Mestrado em ESTUDOS INTERDISCIPLINARES
+SOBRE MULHERES, GÊNERO E FEMINISMO Instituição de Ensino: UNIVERSIDADE FEDERAL
+DA BAHIA, Salvador Biblioteca Depositária: Repositório Institucional da UFBA
+Detalhes
+6. XAVIER, LISIMERE CORDEIRO DO VALE. O REISADO BOI CORAÇÃO: TESOURO VIVO NO
+CONTEXTO DA CULTURA E DA EDUCAÇÃO NA CIDADE DE OCARA, CEARÁ.’ 18/06/2019 158
+f. Doutorado em EDUCAÇÃO Instituição de Ensino: UNIVERSIDADE FEDERAL DO CEARÁ,
+Fortaleza Biblioteca Depositária: REPOSITÓRIO INSTITUCIONAL – UFC
+Detalhes
+7. CADDAH, LAILA IBIAPINA. Tradições e invenções no reisado de Raimundo Branquinho, na
+comunidade Boquinha, zona rural sudeste de Teresina.’ 09/10/2014 undefined f. Mestrado em
+ANTROPOLOGIA Instituição de Ensino: FUNDAÇÃO UNIVERSIDADE FEDERAL DO PIAUÍ,
+Teresina Biblioteca Depositária: undefined
+Detalhes
+8. BONINI, VALÉRIA CRISTINA. IMAGEM, EDUCAÇÃO E CONHECIMENTO: A FOTOGRAFIA
+SOBRE O REISADO DE SABAL’ 01/03/2012 133 f. Mestrado em EDUCAÇÃO Instituição de Ensino:
+UNIVERSIDADE TIRADENTES, Aracaju Biblioteca Depositária: UNIT
+Trabalho anterior à Plataforma Sucupira
+9. Silva, Simone Pereira da. – Os sentidos da festa: (re)significações simbólicas do Reisado de Congo em
+Barbalha – CE (1960-1970)’ 01/03/2011 142 f. Mestrado em HISTÓRIA Instituição de Ensino:
+UNIVERSIDADE FEDERAL DA PARAÍBA/JOÃO PESSOA, JOÃO PESSOA Biblioteca Depositária:
+Biblioteca da UFPB/Biblioteca do CCHL/UFPB
+Trabalho anterior à Plataforma Sucupira
+Chat GPT:
+[p. 115]
+Com base nos títulos das dissertações que você encontrou, aqui estão três planos de redação possíveis
+para a revisão da literatura sobre “Reisado”:
+Plano 1: Abordagem Temática
+Nesta estratégia, você pode agrupar as dissertações de acordo com os temas centrais que elas parecem
+abordar.
+1.1. Práticas Culturais e Performances: Dissertações 1, 4, 5 e 7.
+1.2. Reisado e Educação: Dissertações 3, 6 e 8.
+1.3. Reisado, Sociedade e História: Dissertações 2, 9.
+Plano 2: Abordagem Geográfica
+Aqui, as dissertações podem ser organizadas com base na localização geográfica do Reisado que é
+estudado.
+2.1. Reisado na Bahia: Dissertações 1 e 5.
+2.2. Reisado no Piauí: Dissertações 2 e 7.
+2.3. Reisado no Ceará: Dissertações 3, 6, 9.
+2.4. Reisado em outros lugares: Dissertação 8.
+Plano 3: Abordagem Metodológica
+Neste plano, você pode agrupar as dissertações com base em suas metodologias de pesquisa, tais como
+estudos de caso, etnografia, análise de discurso, etc.
+3.1. Estudos de Caso (Estudos que se concentram em uma comunidade ou grupo específico):
+Dissertações 1, 4, 5, 6, 7.
+3.2. Análise Histórica (Estudos que buscam entender o Reisado em um contexto histórico mais amplo):
+Dissertação 9.
+3.3. Educação e Pedagogia (Estudos que consideram o Reisado como uma ferramenta educacional ou
+pedagógica): Dissertações 3, 6, 8.
+3.4. Antropologia e Estudos Culturais (Estudos que abordam o Reisado do ponto de vista antropológico
+ou cultural): Dissertações 2, 7.
+Espero que estas sugestões de planos de redação ajudem você a organizar sua revisão da literatura de
+maneira clara e sistemática. Lembre-se de que a forma como você decide estruturar sua revisão deve
+refletir os objetivos e a finalidade da sua pesquisa.
+
+
+Quadro 3.
+Minha orientanda:
+Escrevi essa primeira parte da revisão da literatura sobre o Terno de Reis. Meu professor me deu este
+modelo:
+Encontramos [quantidade absoluta] trabalhos que tratam de questões relacionadas ao [tema]. Cerca de
+[quantidade absoluta/relativa] foram publicados na forma de [gênero]. O restante, [quantidade
+absoluta/relativa] ganha a forma de [gênero]. No que diz respeito ao [problema principal que orientou
+esta revisão da literatura], dividimos estes textos entre os que [anuncia um tipo ou classe] e os que
+[anuncia outro tipo ou classe] OU / dividimos estes textos entre os que foram publicados em [anuncia
+distribuição espacial], enquanto dos demais [anuncia distribuição espacial] OU / dividimos estes textos
+entre os publicados até [anuncia distribuição temporal] e os que foram publicados em [anuncia
+distribuição temporal] OU / dividimos estes textos entre os que abordam objetos to tipo [uma natureza ou
+circunstância de objeto] e os que focam em [outra natureza ou circunstância de objeto] OU / dividimos
+estes textos entre os que focam parcialmente o problema [anuncia distribuição por proximidade com o
+problema] e os que focam de maneira direta. Os textos que [tipo/espaço/tempo/nível de proximidade]
+entendem que o problema é causado por [anuncia a causa]. Baseados em pressupostos [anuncia
+conceitos, princípios ou teorias que fundamentam a solução ao problema], afirmam que a melhor
+alternativa está em [anuncia os procedimentos a serem tomados e/ou as habilidades, conhecimentos,
+[p. 116]
+valores e atitudes a serem desenvolvidos e/ou estimulados]. Sobre os textos que [tipo/espaço/tempo/nível
+de proximidade], constatamos que eles entendem que o problema é causado por [anuncia a causa]. O
+resultados de pesquisas deste tipo estão fundamentados no princípio de que [anuncia conceitos,
+princípios ou teorias que fundamentam a solução ao problema]. Eles afirmam que a saída para [anuncia o
+problema] é [anuncia os procedimentos a serem tomados e/ou as habilidades, conhecimentos, valores e
+atitudes a serem desenvolvidos e/ou estimulados].
+Verifique se ele está conforme o modelo. Se não estiver, faça as adequações necessárias. Ao final, liste
+todas as alterações que fez no meu texto. Segue o meu texto: […]
+Chat GPT:
+Seu texto segue bem próximo ao modelo fornecido pelo seu professor. Algumas pequenas modificações
+ajudarão a alinhar ainda mais com o padrão solicitado. Seguem as alterações propostas com os
+respectivos motivos:
+1. Modificada a introdução para incluir o número total de trabalhos encontrados e a quantidade
+relativa/absoluta que cada gênero representa.
+Motivo:** Conformidade com o modelo sugerido pelo professor, que pedia por quantidades absolutas e
+relativas dos gêneros dos trabalhos encontrados.
+2. Removida a explicação detalhada sobre o motivo pelo qual a palavra-chave “Terno de Reis” não
+produziu os resultados desejados.
+Motivo:** A explicação era muito específica e detalhada para uma revisão de literatura, que deve focar
+mais nos resultados e suas implicações do que nos detalhes do processo de pesquisa.
+3. Modificada a sentença sobre a divisão dos textos para indicar mais claramente os critérios usados para
+a divisão.
+Motivo:** Para seguir o modelo fornecido pelo professor, que sugeria uma divisão mais explícita dos
+textos com base em critérios específicos.
+Segue a versão revisada de seu texto:
+2. Resultados (Texto original)                       2. Resultados (Texto revisado)
+A base de pesquisa foi o banco de dados de teses e A base de pesquisa foi o banco de dados de teses e
+dissertações da CAPES. Utilizando o descritor de dissertações da CAPES. Utilizando o descritor de
+pesquisa “Terno de Reis” foram encontradas            pesquisa “Reisado”, encontramos 40 trabalhos que
+1.478.561 pesquisas sendo que esse elástico           tratam de questões relacionadas ao “Terno de Reis”.
+resultado de pesquisa ocorre graças, pois o filtro de Destes, 11, todos realizados entre 2011 e 2022,
+pesquisa leva em consideração os resultados para foram selecionados para a revisão, pois estavam
+cada termo do descritos utilizado ou seja             mais alinhados com as temáticas de memória,
+apresentam os resultados somados para além do         cultura popular e religiosidade.
+título os termos individuais “Terno”, “de” e “reis”,
+que não retratam propriamente ao tema abordado        Desses 11 trabalhos, 10 foram publicados na forma
+nesse estudo.                                         de dissertações de mestrado e 1 como tese de
+                                                      doutorado. Em relação ao problema principal desta
+Por isso foi utilizado o descritor “Reisado” onde     revisão da literatura, que é a rememoração da
+foram encontrados 40 resultados para o tema, sendo tradição cultural do Terno de Reis em Barro Alto,
+que destas apenas 11 dissertações e teses foram       Bahia, dividimos estes textos entre os que focam na
+selecionadas para a revisão por estarem com maior temática da Cultura Popular e os que focam na
+nível de semelhança do tema abordado, todas           Religiosidade.
+realizadas entre 2011 e 2022 e relacionadas com as
+temáticas de memória, cultura popular e               A maior parte dos trabalhos foi realizada na Bahia
+religiosidade.                                        entre os anos de 2019 a 2022. Todos eles abordam a
+                                                      manifestação cultural local do Terno de Reis, com
+A maioria dos trabalhos selecionados tem como         alguns se concentrando também na inclusão
+espaço de estudo o próprio local onde o Terno de      feminina na manifestação cultural.
+Reis é praticado, com destaque para Bahia, Ceará e
+Paraíba. No que diz respeito a rememorar a tradição Os textos que focam na temática da Cultura Popular
+cultural do Terno de Reis em Barro Alto, Bahia,       identificam a perda dessa cultura ao longo dos anos
+dividimos estes textos entre os que envolvem a        e das gerações como o problema principal. Isso é
+temática Cultura Popular e a religiosidade (fé) como atribuído principalmente ao processo de transmissão
+inspiração para as brincadeiras do Terno.             do conhecimento e das práticas, à ausência de
+[p. 117]
+                                                      políticas públicas de incentivo e à falta de
+A divisão foi organizada entre os que foram
+                                                      divulgação dos benefícios da permanência dessas
+publicados entre 2011 a 2022, sendo a maior parte
+                                                      práticas culturais nas comunidades. Baseados em
+pesquisados na Bahia e se classificaram entre
+                                                      pressupostos socioculturais, esses trabalhos
+achados do ano 2019 a 2022. Entre os textos que
+                                                      propõem a inclusão dos participantes não apenas
+abordam objetos do tipo cultura popular foi
+                                                      como personagens das simbologias, mas também
+apresentadas as mais diversas manifestações que
+                                                      como inovadores e guardiões de uma tradição.
+englobam culturas locais e os que focam em
+religiosidade que relata a fé ao que corresponde o     Por outro lado, os textos que focam na
+sagrado e o profano.                                   Religiosidade abordam o problema da inter-
+                                                       religiosidade entre as religiões de matriz africana e
+Houve aqueles que tratam de forma segundaria o
+                                                       o catolicismo, além da resistência da prática quando
+problema acerca da temática de gênero, estes
+                                                       comparada a outras práticas culturais. Esses
+embora apresentem Reisado como cultura popular,
+                                                       trabalhos sugerem que o respeito e a compreensão
+relatam ainda significativa preocupação com a
+                                                       da diversidade religiosa, assim como a valorização
+inclusão feminina na manifestação cultural.
+                                                       da prática do Terno de Reis como uma forma de
+Em sua maioria os textos que supracitados              expressão da fé, podem ser caminhos para preservar
+entendem que o problema é a perca dessa cultura        essa tradição.
+nos decorres dos anos e das gerações, sendo que
+                                                       Para os textos que tratam de forma secundária a
+justificada principalmente pelo processo de
+                                                       temática de gênero, identificou-se uma preocupação
+transmissão do conhecimento e das práticas,
+                                                       significativa com a inclusão feminina na
+ausência de políticas públicas de incentivo e falta de
+                                                       manifestação cultural do Terno de Reis. Eles
+divulgação dos benefícios da permanência dessas
+                                                       propõem que a ampliação da participação das
+práticas culturais nas comunidades. Outros tratam
+                                                       mulheres pode contribuir para a continuidade e a
+ainda da Inter religiosidade entre as religiões de
+                                                       renovação dessa expressão cultural.
+matriz africana e o catolicismo além da resistência
+da pratica quando comparada a práticas culturais. Em síntese, a revisão da literatura sobre o Terno de
+                                                       Reis revela a importância da manutenção dessa
+Baseados em pressupostos, compreende-se como
+                                                       prática cultural, seja por seu valor intrínseco como
+alternativas para solucionar os problemas citados
+                                                       manifestação da cultura popular e da religiosidade
+incluir a participação dos brincantes não só como
+                                                       local, seja por seu potencial de inclusão e renovação
+personagem das simbologias, mas também como
+                                                       a partir da participação feminina. As dificuldades
+inovador e possuidor de uma tradição, de um
+                                                       encontradas para a perpetuação do Terno de Reis,
+contexto que lhe garante base para seus objetivos,
+                                                       contudo, sugerem a necessidade de políticas
+produções e trabalho, ou seja, do imaginário, do
+                                                       públicas mais efetivas de incentivo e de estratégias
+simbólico para as formas de sobrevivências e de
+                                                       de transmissão de conhecimento que garantam sua
+mercantilização desses produtos culturais.
+                                                       sobrevivência para as próximas gerações.
+Um lembrete sobre o uso do Chat GPT em revisões. Hoje, maio de 2023, você deve fugir das indicações
+de leitura (teses e dissertações) do GPT “como o diabo foge da cruz”. O Chat não tem autonomia, não tem
+ego, não é uma pessoa. Se não for orientado/calibrado em suas funções, ele fornece títulos de dissertações
+e teses de modo aleatório. Dizendo e outro modo, não oferece sugestões de leitura a partir de uma
+hierarquização por credibilidade. Então, faça a seleção de textos de modo analógico (à moda antiga). Não
+confie no Chat GPT.
+Siga os critérios de credibilidade apresentados por pesquisadores experientes. Busque fontes
+bibliográficas nesta ordem: 1. teses e dissertações; 2. trabalhos publicados em congresso e artigos
+publicados em revistas acadêmicas; 3. livros autorais; 4. livros e capítulos de livros publicados em
+coletâneas multiautorais; 5. conferências em vídeo, podcasts, entrevistas. Enfim, politicamente falando,
+siga o seu orientador. No final das contas, é ele quem vai te levar à banca de qualificação.
+
+
+Cronograma de atividades
+A etimologia palavra “cronograma” remete às expressões escrita do tempo ou desenho do tempo. Hoje,
+“cronograma” significa “gráfico demonstrativo do início e do término das diversas fases de um processo
+operacional, dentro das faixas de tempo previamente determinadas.” (Michaelis, sd.).
+Do mesmo modo que as fontes e o quadro teórico-metodológico, o cronograma fornece à banca
+examinadora mais um elemento de credibilidade do seu trabalho. É mais uma demonstração de que você é
+capaz de executar o projeto e, mais importante, de demonstrar que ele se enquadra no escopo da realidade
+em termos de habilidades, tempos e produtos.
+[p. 118]
+Por essa razão, o emprego de “fases” e “tempos” encerra o seu formato, em geral, disposto em um quadro
+estruturado em duas colunas.
+Não tem mistério. Na primeira coluna ficam os verbos indicadores do que você vai fazer e os substantivos
+indicadores do que esse fazer vai resultar. Na segunda e/ou demais colunas ficam os tempos nos quais
+você vai fazer e entregar os resultados anunciados na primeira.
+Boa estratégia para quem se inicia na construção de projetos é tomar os objetivos específicos como
+conteúdo básico da coluna 1. Esse procedimento possui duas vantagens.
+Em primeiro lugar, ele discrimina para o leitor as habilidades e ações básicas da pesquisa de modo
+hierarquizado.
+Em segundo lugar, ele sinaliza para o leitor um provável caminho para o plano de redação da dissertação
+de mestrado ou da monografia.
+A divisão do tempo fica a seu critério. Quanto mais detalhado, maior o compromisso e a vigilância com
+os prazos. Quanto menos detalhado melhor a legibilidade e compreensão das etapas e durações da
+pesquisa.
+Neste exemplo, o preenchimento das linhas da primeira coluna intercala habilidades/ações de pesquisa e
+habilidades/ações de ensino e habilidades/ações de extensão.
+A ordem do preenchimento das atividades possui uma hierarquia: pesquisa, ensino e extensão. A ordem de
+preenchimento das colunas não possui hierarquia, mas aconselho preencher os quadrinhos na direção dos
+extremos ao centro. No quadro abaixo, por exemplo, preenchi em primeiro lugar o quadrinho do 1º.
+Trimestre, relativo ao aprofundamento da revisão da literatura, e o quadrinho do 8º. Trimestre, relativo à
+defesa da dissertação. Esse movimento eu repeti até chegar ás últimas atividades (que estão nos centros
+horizontal e vertical do cronograma).
+Observem este fictício organograma baseado na pesquisa de Joceneide Cunha.
+
+
+                                                  Periodização (Ano/Trimestre)
+Atividades
+                                                  2023                           2024
+                                                  1º.    2º.    3º.    4º.       5º.    6º.   7º.    8º.
+Aprofundamento da revisão da literatura e
+ajustes no projeto inicial
+Descrever as condições socioeconômicas
+experimentadas pelos africanos
+Cumprimento dos créditos do primeiro período
+do mestrado
+Identificar quantidade e ocupação das
+populações africanas
+Cumprimento dos créditos do segundo período
+do mestrado
+Exame de qualificação
+Identificar situações estratégias mediadoras da
+criação de identidades entre africanos
+Cumprimento dos créditos do terceiro período
+do mestrado
+Identificar “nações” de africanos em Sergipe
+Defesa de dissertação
+[p. 119]
+Tente você mesmo fazer um cronograma inicial. Não se preocupe em “acertar de primeira”. Um projeto é
+um plano e um cronograma é um plano dentro do plano. Isso quer dizer que ele será modificado ao longo
+do desenvolvimento da pesquisa.
+Se você tiver dificuldades com este modelo, consulte ferramentas de IA. Veja a contribuição do GPT para
+esta sessão, no quadro 2.
+
+
+Quadro 2.
+Itamar:
+Apresente vários modelos de cronograma de atividades para um projeto de pesquisa histórica, dos mais
+simples e abstratos aos mais complexos e detalhistas.
+Chat GPT:
+Cronogramas são ferramentas essenciais na organização de um projeto de pesquisa histórica. Aqui estão
+alguns exemplos de cronogramas, desde os mais simples aos mais complexos:
+1. Cronograma Básico
+Um cronograma básico pode ser feito usando uma lista ou tabela. Por exemplo:
+Mês        Atividade
+Maio       Definição do tema e revisão bibliográfica
+Junho      Coleta de fontes primárias
+Julho      Análise das fontes
+Agosto     Escrita do rascunho inicial
+Setembro Revisão e edição
+Outubro Preparação da apresentação final
+2. Cronograma de Gantt
+O cronograma de Gantt é um tipo de gráfico de barras que mostra o cronograma de um projeto. Ele
+permite visualizar a duração de cada tarefa e como as tarefas se sobrepõem. Você pode usar softwares
+como o Microsoft Excel, Google Sheets ou ferramentas de gerenciamento de projetos online para criar
+um cronograma de Gantt.
+                                                       Julh
+Atividade                                 Maio Junho        Agosto Setembro Outubro
+                                                       o
+Definição do tema e revisão
+                                          X
+bibliográfica
+Coleta de fontes primárias                      X      X
+Análise das fontes                                     X    X
+Escrita do rascunho inicial                                 X      X
+Revisão e edição                                                   X           X
+Preparação da apresentação final                                               X
+
+
+3. Cronograma Detalhado
+Um cronograma detalhado quebra cada atividade em tarefas menores. Por exemplo:
+Seman
+      Atividade
+a
+1         Definição do tema
+[p. 120]
+Seman
+      Atividade
+a
+2-3       Pesquisa bibliográfica inicial
+4         Planejamento da coleta de fontes primárias
+5-8       Coleta de fontes primárias
+9-10      Categorização e análise inicial das fontes
+11-12     Análise aprofundada das fontes
+13-15     Esboço inicial da pesquisa
+16-18     Revisão e edição do rascunho
+19-20     Preparação da apresentação final
+    3. Cronograma de Caminho Crítico (CPM)
+O CPM é uma técnica de gerenciamento de projetos que identifica as tarefas mais importantes (o
+caminho crítico) de um projeto. Este é um método mais avançado e pode ser útil para projetos de
+pesquisa grandes e complexos. Existem softwares específicos disponíveis para criar cronogramas CPM.
+5. Cronograma em Linha do Tempo
+Uma linha do tempo pode ser uma maneira visualmente agradável de representar o cronograma do
+projeto. Por exemplo:
+arduino
+ Maio — Definição do tema e revisão bibliográfica
+|
+Junho — Coleta de fontes primárias
+|
+Julho — Análise das fontes
+|
+Agosto — Escrita do rascunho inicial
+|
+Setembro — Revisão e edição
+|
+Outubro — Preparação da apresentação final
+Existem muitas ferramentas online que podem ajudá-lo a criar uma linha do tempo visualmente atraente.
+6. Cronograma Detalhado em Tabela
+Aqui está um exemplo de um cronograma mais detalhado, que divide cada mês em semanas:
+Semana/Mês                                              Atividade
+Semana 1/Maio                                           Definição do tema
+Semana 2/Maio                                           Pesquisa bibliográfica inicial
+Semana 3/Maio                                           Planejamento da coleta de fontes primárias
+Semana 4/Maio – Semana 2/Junho                          Coleta de fontes primárias
+Semana 3/Junho – Semana 4/Junho                         Categorização e análise inicial das fontes
+Semana 1/Julho – Semana 2/Julho                         Análise aprofundada das fontes
+Semana 3/Julho – Semana 4/Julho – Semana 1/Agosto       Esboço inicial da pesquisa
+[p. 121]
+Semana/Mês                                                  Atividade
+
+
+Semana 2/Agosto – Semana 3/Agosto – Semana 4/Agosto Revisão e edição do rascunho
+Semana 1/Setembro – Semana 2/Setembro                       Preparação da apresentação final
+Semana 3/Setembro – Semana 4/Setembro                       Apresentação do projeto de pesquisa
+7. Cronograma em Plataformas de Gerenciamento de Projetos
+Plataformas de gerenciamento de projetos como Trello, Asana, ou Monday podem ser usadas para criar
+cronogramas interativos e colaborativos. Essas plataformas permitem atribuir tarefas a membros da
+equipe, adicionar datas de vencimento e acompanhar o progresso do projeto.
+8. Cronograma em Software de Mapas Mentais
+Softwares de mapas mentais como XMind ou MindMeister também podem ser usados para criar
+cronogramas visuais. Isso pode ser útil para entender as relações entre diferentes tarefas e para visualizar
+o fluxo geral do projeto.
+Lembre-se de que o tipo de cronograma que você escolhe usar dependerá das necessidades específicas do
+seu projeto, da sua equipe e do seu próprio estilo de trabalho. Além disso, é importante manter a
+flexibilidade para adaptar o cronograma conforme o projeto avança.
+
+
+
+
+3. Redação final do projeto
+Agora que você já possui todos os elementos básicos de um projeto de pesquisa, já pode iniciar a redação
+final. Ela obedecerá às prescrições da banca à qual você submeterá o seu empreendimento.
+Cada programa possui um modo particular de configurar os planos dos candidatos. A maioria, contudo,
+comunga dos elementos básicos que conhecemos nesta oficinal. Cabe a você fazer as adaptações exigidas
+e tentar, inclusive, submeter o seu projeto à mais de uma banca examinadora.
+Aqui, também, a IA pode auxiliar. Depois de redigido o projeto dentro das exigências do programa, faça
+questionamentos em termos de lógica, composição e expressão, analise a resposta, faça modificações que
+forem pertinentes e faça contato com seu futuro orientador.
+
+
+Conclusão
+Nesta terceira e última sessão da nossa oficina, tentei convencê-los de que a revisão da literatura amplia a
+qualidade do seu projeto e reforça a credibilidade dos membros da banca sobre a exequibilidade do seu
+projeto.
+Também sugeri que observasse os objetivos específicos durante a formulação do cronograma de
+atividades, reiterando que os elementos básicos são as habilidades (fazer coisas) e o tempo (fazer coisas
+em tempo adequado).
+Por fim, aconselhei seguir à risca os editais de seleção, observando principalmente a estrutura prescrita
+para os projetos de pesquisa. Os elementos produzidos nestas três seções de oficina são considerados
+básicos nos livros da área. Contudo, o determinante da estrutura do projeto (quantidade e natureza de
+elementos, extensão em páginas etc.) quem fornece é o programa no qual você deseja integrar.
+Agradeço a acolhida durante esses dias na Uneb e fico à disposição de vocês e do programa para
+eventuais aprofundamentos dos tópicos discutidos na oficina.
+Até breve.
+
+
+Para citar este texto
+[p. 122]
+FREITAS, Itamar. Produzindo projetos de pesquisa histórica com Inteligência Artificial: da revisão da
+literatura à redação final. Resenha Crítica. Aracaju/Crato, 19 maio, 2023. Disponível em
+<https://www.resenhacritica.com.br/todas-as-categorias/produzindo-projetos-de-pesquisa-historica-com-
+inteligencia-artificial-da-revisao-da-literatura-a-redacao-final/>.
+Tags: Chat GPT, Inteligência artificial, Projeto de Pesquisa
