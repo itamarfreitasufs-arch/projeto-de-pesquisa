@@ -32,7 +32,7 @@ Quatro regras sustentam a conduta:
 - [`projeto-de-pesquisa/SKILL.md`](projeto-de-pesquisa/SKILL.md): as instruções.
 - [`projeto-de-pesquisa/references/`](projeto-de-pesquisa/references/): `metodo.md` (elementos do projeto), `modelos.md` (quadros e modelos de parágrafo), `avaliacao.md` (critérios e regra de decisão) e `oficina-2023.txt` (o texto integral da oficina).
 - [`skill-arquivo-unico.md`](skill-arquivo-unico.md): tudo num arquivo só, para colar em qualquer IA.
-- [`testes/`](testes/): os casos, a ficha de conferência e os resultados.
+- [`testes/`](testes/): os casos, a ficha de conferência e os resultados; o protocolo de validação com usuários (`protocolo-de-validacao.md`) e o diário da skill (`diario.md`).
 - [`docs/nota-de-metodo.md`](docs/nota-de-metodo.md): de onde vem a skill e o que não foi recuperado.
 
 ## Como usar
@@ -54,13 +54,23 @@ Quatro casos (candidato iniciante com tema; parecer sobre anteprojeto fictício 
 - Com a regra de decisão da versão 0.2, as três IAs deram o mesmo parecer ao anteprojeto fictício: quatro elementos inadequados e três parcialmente adequados.
 - O ganho foi maior no Gemini, que sem a skill cumpriu menos da metade dos itens conferidos.
 
-**Ressalvas.** Uma execução por condição. A ficha de conferência foi escrita a partir das instruções e mede a obediência à skill, e não a qualidade do projeto que o candidato escreve. A skill não foi testada em conversa completa nem com candidatos reais. O julgamento cego das respostas pelo autor está pendente. Detalhes em [`testes/RESULTADOS.md`](testes/RESULTADOS.md).
+**Ressalvas.** Uma execução por condição. A ficha de conferência foi escrita a partir das instruções e mede a obediência à skill, e não a qualidade do projeto que o candidato escreve. O julgamento cego das respostas pelo autor está pendente. Detalhes em [`testes/RESULTADOS.md`](testes/RESULTADOS.md).
+
+### Validação com usuários
+
+Em dezembro de 2026, um primeiro validador (V1, mestrando em Desenvolvimento e Meio Ambiente, formação em Biologia) usou a skill no próprio projeto, pelo [protocolo de validação](testes/protocolo-de-validacao.md). O caderno ainda está em preenchimento provisório (faltam horários, uso do plano e as conversas).
+
+- O parecer deu seis "parcialmente adequado" e um "inadequado" (teoria). V1 concordou por inteiro em cinco critérios e em parte em dois, ambos por diferença de área. Deu nota 8 ao parecer e 7 à conversa de construção, e recomendaria a skill com ressalvas.
+- V1 preferiu o parecer com a skill ao parecer sem ela, que foi mais genérico e reescreveu os objetivos sem pedido.
+- Fora da História, os termos da skill atrapalharam um pouco: métodos paleográfico e diplomático, "leitura das fontes" para entrevista, base pública e imagem de satélite, revisão só pelo Catálogo da CAPES. O parecer também não olha a parte propositiva que programas interdisciplinares pedem.
+
+Achados, classificação e propostas para a versão 0.4 no [diário](testes/diario.md).
 
 ## Limites
 
 - As instruções internas do GPT original não foram recuperadas. Os sete critérios do parecer vêm de uma resposta do GPT de abril de 2025 e podem divergir do documento "Avaliando projetos de pesquisa acadêmica", que não foi localizado.
 - A skill não escreve o projeto no lugar da pessoa nem garante aprovação. O parecer aponta coerência interna e adequação ao edital.
-- Os exemplos vêm da pesquisa histórica. Em outras áreas, os nomes dos métodos e os tipos de fonte precisam de adaptação.
+- Os exemplos vêm da pesquisa histórica. Em outras áreas, os nomes dos métodos e os tipos de fonte precisam de adaptação: na primeira validação, nas Ciências Ambientais, "fontes" precisou ser lido como dados e "leitura" como coleta e análise.
 
 ## Como citar
 
